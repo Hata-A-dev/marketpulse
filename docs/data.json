@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28 02:59 UTC",
+  "updated_at": "2026-11-29 01:44 UTC",
   "prices": {
     "sp500": {
       "price": 7297.49,
@@ -10,12 +10,12 @@
       "change_pct": 2.31
     },
     "gold": {
-      "price": 3668.5,
-      "change_pct": 3.75
+      "price": 3639.6,
+      "change_pct": 2.94
     },
     "usdjpy": {
-      "price": 159.28,
-      "change_pct": 0.04
+      "price": 159.51,
+      "change_pct": 0.14
     },
     "vix": {
       "price": 23.81,
@@ -29,52 +29,46 @@
   },
   "news": [
     {
-      "title": "Stock Market LIVE: GIFT Nifty signals negative open; Asia markets advance as tech shares rise",
+      "title": "Beats Stock Market Upswing: What Investors Need to Know",
       "tag": "株式",
       "ago": "1日前",
-      "url": "https://www.business-standard.com/markets/news/stock-market-live-november-27-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-mahanadi-coalfields-share-price-ipo-today-126112700100_1.html"
+      "url": "https://biztoc.com/x/aebac02690692093"
     },
     {
-      "title": "If a Market Correction Is Around the Corner, I'm Making This 1 Easy Move",
+      "title": "JPMorgan Chase & Co. (JPM) Outpaces Stock Market Gains: What You Should Know",
       "tag": "株式",
       "ago": "1日前",
-      "url": "https://biztoc.com/x/f400021d02b235fc"
+      "url": "https://biztoc.com/x/86ab2c528375dd8b"
     },
     {
-      "title": "Binance completes withdrawal recovery four weeks after $6.3B hack",
+      "title": "Uncertainty-aware transactive energy management of renewable interconnected microgrids with flexible cryptocurrency mining loads",
       "tag": "BTC",
       "ago": "1日前",
-      "url": "https://cointelegraph.com/news/binance-completes-withdrawal-recovery-four-weeks-after-63b-hack"
+      "url": "https://www.nature.com/articles/s41598-026-81046-3.pdf"
     },
     {
-      "title": "Michael Saylor’s Net Worth Plunges $6 Billion: The Cost of His Bitcoin Bet",
+      "title": "Rule to Allow Crypto in 401(k)s Arrives at White House for Final Review",
       "tag": "BTC",
       "ago": "1日前",
-      "url": "https://www.newsbtc.com/bitcoin-news/michael-saylor-net-worth/"
+      "url": "https://activistpost.com/rule-to-allow-crypto-in-401ks-arrives-at-white-house-for-final-review/"
     },
     {
-      "title": "Economic Digest: A Snapshot of Nepal’s Business News",
+      "title": "Wall Street ends higher as battered AI stocks gain in volatile week",
       "tag": "金",
       "ago": "1日前",
-      "url": "https://english.khabarhub.com/2026/27/577194/"
+      "url": "https://www.freemalaysiatoday.com/category/business/2026/11/28/wall-street-ends-higher-as-battered-ai-stocks-gain-in-volatile-week"
     },
     {
-      "title": "AP plans India's first bonded customs-free airport-port corridors in Tirupati region",
+      "title": "SP govt brought NPS to UP in 2005, now promises old pension: Yogi",
       "tag": "金",
       "ago": "1日前",
-      "url": "https://timesofindia.indiatimes.com/city/vijayawada/ap-plans-indias-first-bonded-customs-free-airport-port-corridors-in-tirupati-region/articleshow/136201744.cms"
+      "url": "https://timesofindia.indiatimes.com/city/lucknow/sp-govt-brought-nps-to-up-in-2005-now-promises-old-pension-yogi/articleshow/136232429.cms"
     },
     {
-      "title": "Dollar lingers near 22-month peak as AI worries simmer",
+      "title": "The Real Banking History Behind George Bailey’s Building and Loan in ‘It’s a Wonderful Life’",
       "tag": "経済",
       "ago": "1日前",
-      "url": "https://m.economictimes.com/markets/forex/forex-news/dollar-lingers-near-22-month-peak-as-ai-worries-simmer/articleshow/136207046.cms"
-    },
-    {
-      "title": "Gold steady, heads for weekly gain as markets await Fed signals",
-      "tag": "経済",
-      "ago": "1日前",
-      "url": "https://m.economictimes.com/markets/commodities/news/gold-steady-heads-for-weekly-gain-as-markets-await-fed-signals/articleshow/136206965.cms"
+      "url": "https://www.mentalfloss.com/real-banking-history-george-bailey-its-a-wonderful-life"
     }
   ],
   "summary": "毎朝自動更新中。価格データはyfinance・CoinGeckoより取得。",
@@ -206,12 +200,11 @@
         3651.4,
         3561.9,
         3535.8,
-        3668.5
+        3639.6
       ]
     },
     "usdjpy": {
       "dates": [
-        "10/19",
         "10/20",
         "10/21",
         "10/22",
@@ -240,10 +233,10 @@
         "11/24",
         "11/25",
         "11/26",
-        "11/27"
+        "11/27",
+        "11/28"
       ],
       "values": [
-        157.81,
         158.52,
         158.27,
         158.13,
@@ -272,7 +265,8 @@
         159.01,
         159.26,
         159.21,
-        159.28
+        159.28,
+        159.51
       ]
     },
     "nasdaq": {
