@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29 01:44 UTC",
+  "updated_at": "2026-11-30 02:17 UTC",
   "prices": {
     "sp500": {
       "price": 7297.49,
@@ -10,12 +10,12 @@
       "change_pct": 2.31
     },
     "gold": {
-      "price": 3639.6,
-      "change_pct": 2.94
+      "price": 3693.9,
+      "change_pct": 1.49
     },
     "usdjpy": {
-      "price": 159.51,
-      "change_pct": 0.14
+      "price": 159.43,
+      "change_pct": 0.09
     },
     "vix": {
       "price": 23.81,
@@ -29,46 +29,52 @@
   },
   "news": [
     {
-      "title": "Beats Stock Market Upswing: What Investors Need to Know",
+      "title": "Huge Market Rebound Shows Why It Pays to Stay Invested",
       "tag": "株式",
       "ago": "1日前",
-      "url": "https://biztoc.com/x/aebac02690692093"
+      "url": "https://biztoc.com/x/736468e2ff03f0bf"
     },
     {
-      "title": "JPMorgan Chase & Co. (JPM) Outpaces Stock Market Gains: What You Should Know",
+      "title": "Anthropic set for Nasdaq-100 inclusion, putting QQQ investors on the buy side",
       "tag": "株式",
       "ago": "1日前",
-      "url": "https://biztoc.com/x/86ab2c528375dd8b"
+      "url": "https://cryptobriefing.com/anthropic-nasdaq-100-inclusion-qqq/"
     },
     {
-      "title": "Uncertainty-aware transactive energy management of renewable interconnected microgrids with flexible cryptocurrency mining loads",
+      "title": "Coinbase reassures client asset safety amid AI cryptography rumors",
       "tag": "BTC",
       "ago": "1日前",
-      "url": "https://www.nature.com/articles/s41598-026-81046-3.pdf"
+      "url": "https://cryptobriefing.com/coinbase-reassures-client-asset-safety-amid-ai-cryptography-rumors/"
     },
     {
-      "title": "Rule to Allow Crypto in 401(k)s Arrives at White House for Final Review",
+      "title": "Bitcoin’s recovery faces a $12.9 billion liquidity problem as Tether supply continues to shrink",
       "tag": "BTC",
       "ago": "1日前",
-      "url": "https://activistpost.com/rule-to-allow-crypto-in-401ks-arrives-at-white-house-for-final-review/"
+      "url": "https://cryptoslate.com/bitcoins-recovery-faces-a-12-9-billion-liquidity-problem-as-tether-supply-continues-to-shrink/"
     },
     {
-      "title": "Wall Street ends higher as battered AI stocks gain in volatile week",
+      "title": "Sanatan traditions at heart of Kashi’s growth story: Yogi",
       "tag": "金",
       "ago": "1日前",
-      "url": "https://www.freemalaysiatoday.com/category/business/2026/11/28/wall-street-ends-higher-as-battered-ai-stocks-gain-in-volatile-week"
+      "url": "https://timesofindia.indiatimes.com/city/lucknow/sanatan-traditions-at-heart-of-kashis-growth-story-yogi/articleshow/136255077.cms"
     },
     {
-      "title": "SP govt brought NPS to UP in 2005, now promises old pension: Yogi",
+      "title": "Band, bajaa, jobs: MP weddings drive hiring spree this year",
       "tag": "金",
       "ago": "1日前",
-      "url": "https://timesofindia.indiatimes.com/city/lucknow/sp-govt-brought-nps-to-up-in-2005-now-promises-old-pension-yogi/articleshow/136232429.cms"
+      "url": "https://timesofindia.indiatimes.com/city/bhopal/band-bajaa-jobs-mp-weddings-drive-hiring-spree-this-year/articleshow/136254986.cms"
     },
     {
-      "title": "The Real Banking History Behind George Bailey’s Building and Loan in ‘It’s a Wonderful Life’",
+      "title": "Australia’s Labor suffers landslide defeat in Victoria state election",
       "tag": "経済",
       "ago": "1日前",
-      "url": "https://www.mentalfloss.com/real-banking-history-george-bailey-its-a-wonderful-life"
+      "url": "https://www.aljazeera.com/news/2026/11/29/australias-labor-suffers-landslide-defeat-in-victoria-state-election"
+    },
+    {
+      "title": "The inside story of how an ASIO shake-up may have changed the odds on Bondi",
+      "tag": "経済",
+      "ago": "1日前",
+      "url": "https://www.abc.net.au/news/2026-11-29/asio-burgess-bondi-terror-insiders-tech-counterintelligence/107431296"
     }
   ],
   "summary": "毎朝自動更新中。価格データはyfinance・CoinGeckoより取得。",
@@ -169,7 +175,8 @@
         "11/23",
         "11/24",
         "11/25",
-        "11/27"
+        "11/27",
+        "11/29"
       ],
       "values": [
         4160.1,
@@ -200,7 +207,8 @@
         3651.4,
         3561.9,
         3535.8,
-        3639.6
+        3639.6,
+        3693.9
       ]
     },
     "usdjpy": {
@@ -234,7 +242,7 @@
         "11/25",
         "11/26",
         "11/27",
-        "11/28"
+        "11/30"
       ],
       "values": [
         158.52,
@@ -266,7 +274,7 @@
         159.26,
         159.21,
         159.28,
-        159.51
+        159.43
       ]
     },
     "nasdaq": {
