@@ -1,154 +1,82 @@
 {
-  "updated_at": "2026-12-01 09:37 UTC",
+  "updated_at": "2026-12-02 16:28 UTC",
   "prices": {
     "sp500": {
-      "price": 7344.73,
-      "change_pct": 0.65
+      "price": 7401.44,
+      "change_pct": -0.04
     },
     "nasdaq": {
-      "price": 24479.21,
-      "change_pct": 1.45
+      "price": 24607.61,
+      "change_pct": -0.78
     },
     "gold": {
-      "price": 3681.6,
-      "change_pct": 0.43
+      "price": 3673.6,
+      "change_pct": 1.27
     },
     "usdjpy": {
-      "price": 159.75,
-      "change_pct": 0.12
+      "price": 160.89,
+      "change_pct": 0.8
     },
     "vix": {
-      "price": 21.31,
-      "change_pct": -2.96
+      "price": 18.63,
+      "change_pct": -3.27
     },
     "usbond": {
-      "price": 4.92,
-      "change_pct": -0.4
+      "price": 5.08,
+      "change_pct": 0.59
     },
     "btc": {
-      "price": 61136.0,
-      "change_pct": 2.69
+      "price": 59540.0,
+      "change_pct": -0.14
     }
   },
   "news": [
     {
-      "title": "AI mega-listings are reversing the buyback math that supported US stocks",
+      "title": "Stock Market Today: S&P 500 Looks to Put Worst November Since 2008 Behind It as Nvidia Surges",
       "tag": "株式",
       "ago": "1日前",
-      "url": "https://cryptobriefing.com/ai-mega-listings-reverse-buyback-support-us-stocks/"
+      "url": "https://biztoc.com/x/0bd733d24fc360fa"
     },
     {
-      "title": "Enron Vs. Nvidia. How Much Risk Is Already Priced In?",
+      "title": "Wall Street poised to open with gains after third straight losing month",
       "tag": "株式",
       "ago": "1日前",
-      "url": "https://realinvestmentadvice.com/resources/blog/enron-vs-nvidia-how-much-risk-is-already-priced-in/"
+      "url": "https://www.bostonherald.com/2026/12/01/wall-street-december/"
     },
     {
-      "title": "Bitcoin ETFs bleed $1.64 billion in a week as November outflows set a record",
+      "title": "US crypto stocks jump as Bitcoin tops $61,000",
       "tag": "BTC",
       "ago": "1日前",
-      "url": "https://cryptobriefing.com/bitcoin-etfs-1-64-billion-weekly-outflows/"
+      "url": "https://biztoc.com/x/66d1fc4b314f07f0"
     },
     {
-      "title": "Coinbase CEO sees regulatory progress, adoption boosting crypto industry",
+      "title": "Bitcoin climbs above $61,000, but market still under heavy pressure",
       "tag": "BTC",
       "ago": "1日前",
-      "url": "https://cryptobriefing.com/coinbase-ceo-sees-regulatory-progress-adoption-boosting-crypto-industry/"
+      "url": "https://www.jpost.com/business-and-innovation/all-news/article-916753"
     },
     {
-      "title": "Badaun’s ‘Peda’: The sweet legacy is being given new recognition",
+      "title": "Today’s News in a Nutshell",
       "tag": "金",
       "ago": "1日前",
-      "url": "https://timesofindia.indiatimes.com/city/lucknow/badauns-peda-the-sweet-legacy-is-being-given-new-recognition/articleshow/136289260.cms"
+      "url": "https://english.khabarhub.com/2026/01/577600/"
     },
     {
-      "title": "Sugar mills of Western UP turn sugarcane belt into a green fuel powerhouse",
+      "title": "Show HN: Big News Day – a news site that catalogs talking points like folktales",
       "tag": "金",
       "ago": "1日前",
-      "url": "https://timesofindia.indiatimes.com/city/lucknow/sugar-mills-of-western-up-turn-sugarcane-belt-into-a-green-fuel-powerhouse/articleshow/136289102.cms"
+      "url": "https://bignews.day/motifs"
     },
     {
-      "title": "Gold poised for third monthly decline; US jobs data in focus",
+      "title": "US job openings hit 2-1/2-year high in October, but hiring weakens",
       "tag": "経済",
       "ago": "1日前",
-      "url": "https://www.thehindubusinessline.com/markets/gold/gold-poised-for-third-monthly-decline-us-jobs-data-in-focus/article71760203.ece"
-    },
-    {
-      "title": "Gold prices to recover 30% YoY to around ₹4,25,891 per 28 grams by Q4 of 2027 feels JP Morgan strategist — Here's why",
-      "tag": "経済",
-      "ago": "1日前",
-      "url": "https://www.livemint.com/money/gold-prices-recovery-30-pc-yoy-q4-2027-around-rs-425891-per-28-grams-jp-morgan-strategist-why-demand-rise-policy-dollar-11796016400195.html"
+      "url": "https://m.economictimes.com/news/international/world-news/us-job-openings-hit-2-1/2-year-high-in-october-but-hiring-weakens/articleshow/136338438.cms"
     }
   ],
   "summary": "毎朝自動更新中。価格データはyfinance・CoinGeckoより取得。",
   "history": {
     "sp500": {
-      "dates": [
-        "10/19",
-        "10/20",
-        "10/21",
-        "10/22",
-        "10/23",
-        "10/26",
-        "10/27",
-        "10/28",
-        "10/29",
-        "10/30",
-        "11/2",
-        "11/3",
-        "11/4",
-        "11/5",
-        "11/6",
-        "11/9",
-        "11/10",
-        "11/11",
-        "11/12",
-        "11/13",
-        "11/16",
-        "11/17",
-        "11/18",
-        "11/19",
-        "11/20",
-        "11/23",
-        "11/24",
-        "11/25",
-        "11/27",
-        "11/30"
-      ],
-      "values": [
-        7690.73,
-        7712.57,
-        7757.17,
-        7663.43,
-        7623.68,
-        7676.77,
-        7722.6,
-        7743.98,
-        7720.39,
-        7580.07,
-        7541.4,
-        7568.92,
-        7688.62,
-        7353.73,
-        7376.86,
-        7549.94,
-        7520.93,
-        7619.38,
-        7592.4,
-        7561.67,
-        7416.59,
-        7340.53,
-        7323.63,
-        7175.83,
-        6910.39,
-        7237.17,
-        7201.09,
-        7182.78,
-        7297.49,
-        7344.73
-      ]
-    },
-    "gold": {
       "dates": [
         "10/21",
         "10/22",
@@ -178,10 +106,75 @@
         "11/25",
         "11/27",
         "11/30",
-        "12/1"
+        "12/1",
+        "12/2"
       ],
       "values": [
-        4150.0,
+        7757.17,
+        7663.43,
+        7623.68,
+        7676.77,
+        7722.6,
+        7743.98,
+        7720.39,
+        7580.07,
+        7541.4,
+        7568.92,
+        7688.62,
+        7353.73,
+        7376.86,
+        7549.94,
+        7520.93,
+        7619.38,
+        7592.4,
+        7561.67,
+        7416.59,
+        7340.53,
+        7323.63,
+        7175.83,
+        6910.39,
+        7237.17,
+        7201.09,
+        7182.78,
+        7297.49,
+        7344.73,
+        7404.2,
+        7401.33
+      ]
+    },
+    "gold": {
+      "dates": [
+        "10/22",
+        "10/23",
+        "10/26",
+        "10/27",
+        "10/28",
+        "10/29",
+        "10/30",
+        "11/2",
+        "11/3",
+        "11/4",
+        "11/5",
+        "11/6",
+        "11/9",
+        "11/10",
+        "11/11",
+        "11/12",
+        "11/13",
+        "11/16",
+        "11/17",
+        "11/18",
+        "11/19",
+        "11/20",
+        "11/23",
+        "11/24",
+        "11/25",
+        "11/27",
+        "11/30",
+        "12/1",
+        "12/2"
+      ],
+      "values": [
         4060.4,
         4007.9,
         4038.4,
@@ -209,12 +202,12 @@
         3535.8,
         3639.6,
         3665.8,
-        3681.6
+        3627.7,
+        3673.6
       ]
     },
     "usdjpy": {
       "dates": [
-        "10/21",
         "10/22",
         "10/23",
         "10/26",
@@ -243,10 +236,10 @@
         "11/26",
         "11/27",
         "11/30",
-        "12/1"
+        "12/1",
+        "12/2"
       ],
       "values": [
-        158.27,
         158.13,
         156.49,
         156.83,
@@ -275,13 +268,12 @@
         159.21,
         159.28,
         159.56,
-        159.76
+        159.61,
+        160.88
       ]
     },
     "nasdaq": {
       "dates": [
-        "10/19",
-        "10/20",
         "10/21",
         "10/22",
         "10/23",
@@ -309,11 +301,11 @@
         "11/24",
         "11/25",
         "11/27",
-        "11/30"
+        "11/30",
+        "12/1",
+        "12/2"
       ],
       "values": [
-        26430.89,
-        26424.82,
         26702.86,
         26008.86,
         25955.34,
@@ -341,7 +333,9 @@
         23733.54,
         23585.8,
         24129.5,
-        24479.21
+        24479.21,
+        24800.05,
+        24607.61
       ]
     }
   }
