@@ -1,83 +1,77 @@
 {
-  "updated_at": "2026-12-03 20:46 UTC",
+  "updated_at": "2026-12-04 10:28 UTC",
   "prices": {
     "sp500": {
-      "price": 7399.97,
-      "change_pct": -0.02
+      "price": 7405.98,
+      "change_pct": 0.06
     },
     "nasdaq": {
-      "price": 24752.95,
-      "change_pct": 0.26
+      "price": 24773.02,
+      "change_pct": 0.34
     },
     "gold": {
-      "price": 3773.4,
-      "change_pct": 2.55
+      "price": 3663.2,
+      "change_pct": -2.86
     },
     "usdjpy": {
-      "price": 160.83,
-      "change_pct": 0.07
+      "price": 161.02,
+      "change_pct": 0.27
     },
     "vix": {
-      "price": 18.71,
-      "change_pct": 1.8
+      "price": 20.78,
+      "change_pct": 12.57
     },
     "usbond": {
       "price": 5.08,
       "change_pct": 0.0
     },
     "btc": {
-      "price": 51901.0,
-      "change_pct": -11.83
+      "price": 51431.0,
+      "change_pct": -2.52
     }
   },
   "news": [
     {
-      "title": "Stock market today: Dow, S&P 500, Nasdaq mixed as investors mourn Warren Buffett, AI rally comes under pressure - Yahoo Finance",
+      "title": "Warren Buffett's Last Lesson: Irreplaceability Is a Single Point of Failure",
       "tag": "株式",
       "ago": "1日前",
-      "url": "https://slashdot.org/firehose.pl?op=view&id=186938985"
+      "url": "https://hackernoon.com/warren-buffetts-last-lesson-irreplaceability-is-a-single-point-of-failure"
     },
     {
-      "title": "The five investors tipped to become the next Warren Buffett… from a controversial billionaire to his heir and his little-known former protégée",
+      "title": "Greg Abel faces first major test as Berkshire Hathaway moves beyond Warren Buffett",
       "tag": "株式",
       "ago": "1日前",
-      "url": "https://www.dailymail.com/yourmoney/article-16339225/warren-buffett-successor-ryan-cohen-greg-abel-bruce-flatt.html"
+      "url": "https://m.economictimes.com/markets/us-stocks/wall-street-guide/greg-abel-faces-first-major-test-as-berkshire-hathaway-moves-beyond-warren-buffett/articleshow/136406356.cms"
     },
     {
-      "title": "Peter Schiff Suggests Solana as Bitcoin Alternative as BTC’s Scarcity Advantage Comes into Question",
+      "title": "'Do not ignore this': Big Tech warns world to adopt advanced encryption as AI advances",
       "tag": "BTC",
       "ago": "1日前",
-      "url": "https://zycrypto.com/peter-schiff-suggests-solana-as-bitcoin-alternative-as-btcs-scarcity-advantage-comes-into-question/"
+      "url": "https://uk.finance.yahoo.com/news/us-tech-companies-tell-organizations-052829924.html"
     },
     {
-      "title": "Standard Chartered Sees Bitcoin’s $60K Risk as a Prime Buying Opportunity amid Market Weakness",
+      "title": "Bitcoin crashes to two-year low as quantum fears mount and nearly $2 billion in crypto bets unravel",
       "tag": "BTC",
       "ago": "1日前",
-      "url": "https://zycrypto.com/standard-chartered-sees-bitcoins-60k-risk-as-a-prime-buying-opportunity-amid-market-weakness/"
+      "url": "https://cryptoslate.com/bitcoin-crashes-to-two-year-low-as-quantum-fears-mount-and-nearly-2-billion-in-crypto-bets-unravel/"
     },
     {
-      "title": " BUSINESS CLASS DEAL! Fly from Milan to Singapore with lie-flat seats from €1,490 return",
+      "title": "A Gift Guide for Everyone, No One, and Karen, Who Has Dementia",
       "tag": "金",
       "ago": "1日前",
-      "url": "https://www.fly4free.com/flight-deals/europe/business-class-flights-from-italy-to-singapore/"
+      "url": "https://longreads.com/2026/12/03/christmas-holiday-gift-guide-dementia/"
     },
     {
-      "title": "Over 5 lakh govt jobs will be created in five years, says CM Suvendu",
-      "tag": "金",
-      "ago": "1日前",
-      "url": "https://timesofindia.indiatimes.com/city/kolkata/over-5-lakh-govt-jobs-will-be-created-in-five-years-says-cm-suvendu/articleshow/136388592.cms"
-    },
-    {
-      "title": "Traders build $40 million options bet on Fed rate cuts from as early as 2027",
+      "title": "Citi expects Fed to hike rates by 25 bps in January after likely December increase",
       "tag": "経済",
       "ago": "1日前",
-      "url": "https://m.economictimes.com/markets/us-stocks/wall-street-guide/traders-build-40-million-options-bet-on-fed-rate-cuts-by-2028/articleshow/136389535.cms"
+      "url": "https://m.economictimes.com/markets/us-stocks/wall-street-guide/citi-expects-fed-to-hike-rates-by-25-bps-in-january-after-likely-december-increase/articleshow/136411946.cms"
     },
     {
-      "title": "Public service cuts could save $48 billion over a decade",
+      "title": "Gold price expectations: How US jobs data impacted the yellow metal; here's what investors should look out for",
       "tag": "経済",
       "ago": "1日前",
-      "url": "https://www.canberratimes.com.au/story/9401940/public-service-cuts-could-save-48-billion-over-a-decade/"
+      "url": "https://www.livemint.com/money/gold-price-expectations-how-us-jobs-data-impacted-the-yellow-metal-heres-what-investors-should-look-out-for-11796280655519.html"
     }
   ],
   "summary": "毎朝自動更新中。価格データはyfinance・CoinGeckoより取得。",
@@ -145,12 +139,11 @@
         7344.73,
         7404.2,
         7401.26,
-        7400.02
+        7405.98
       ]
     },
     "gold": {
       "dates": [
-        "10/23",
         "10/26",
         "10/27",
         "10/28",
@@ -178,10 +171,10 @@
         "11/30",
         "12/1",
         "12/2",
-        "12/3"
+        "12/3",
+        "12/4"
       ],
       "values": [
-        4007.9,
         4038.4,
         4074.6,
         4051.6,
@@ -209,12 +202,12 @@
         3665.8,
         3627.7,
         3679.5,
-        3773.4
+        3770.9,
+        3663.2
       ]
     },
     "usdjpy": {
       "dates": [
-        "10/23",
         "10/26",
         "10/27",
         "10/28",
@@ -243,10 +236,10 @@
         "11/30",
         "12/1",
         "12/2",
-        "12/3"
+        "12/3",
+        "12/4"
       ],
       "values": [
-        156.49,
         156.83,
         157.53,
         157.99,
@@ -275,7 +268,8 @@
         159.56,
         159.61,
         160.71,
-        160.83
+        160.58,
+        161.03
       ]
     },
     "nasdaq": {
@@ -341,7 +335,7 @@
         24479.21,
         24800.05,
         24689.01,
-        24752.95
+        24773.02
       ]
     }
   }
