@@ -1,84 +1,80 @@
 {
-  "updated_at": "2026-12-04 10:28 UTC",
+  "updated_at": "2026-12-05 02:42 UTC",
   "prices": {
     "sp500": {
-      "price": 7405.98,
-      "change_pct": 0.06
+      "price": 7297.07,
+      "change_pct": -1.47
     },
     "nasdaq": {
-      "price": 24773.02,
-      "change_pct": 0.34
+      "price": 24186.78,
+      "change_pct": -2.37
     },
     "gold": {
-      "price": 3663.2,
-      "change_pct": -2.86
+      "price": 3820.1,
+      "change_pct": 1.3
     },
     "usdjpy": {
-      "price": 161.02,
-      "change_pct": 0.27
+      "price": 160.93,
+      "change_pct": 0.22
     },
     "vix": {
-      "price": 20.78,
-      "change_pct": 12.57
+      "price": 21.67,
+      "change_pct": 17.39
     },
     "usbond": {
-      "price": 5.08,
-      "change_pct": 0.0
+      "price": 5.02,
+      "change_pct": -1.18
     },
-    "btc": {
-      "price": 51431.0,
-      "change_pct": -2.52
-    }
+    "btc": {}
   },
   "news": [
     {
-      "title": "Warren Buffett's Last Lesson: Irreplaceability Is a Single Point of Failure",
+      "title": "Warren Buffett: How the 'Sage of Omaha' represents the best of American capitalism",
       "tag": "株式",
       "ago": "1日前",
-      "url": "https://hackernoon.com/warren-buffetts-last-lesson-irreplaceability-is-a-single-point-of-failure"
+      "url": "https://www.livemint.com/opinion/online-views/warren-buffett-how-the-sage-of-omaha-represents-the-best-of-american-capitalism-11796313576266.html"
     },
     {
-      "title": "Greg Abel faces first major test as Berkshire Hathaway moves beyond Warren Buffett",
+      "title": "Warren Buffett leaves behind $150 billion fortune and a legacy built on long-term investing",
       "tag": "株式",
       "ago": "1日前",
-      "url": "https://m.economictimes.com/markets/us-stocks/wall-street-guide/greg-abel-faces-first-major-test-as-berkshire-hathaway-moves-beyond-warren-buffett/articleshow/136406356.cms"
+      "url": "https://m.economictimes.com/news/international/world-news/warren-buffett-leaves-behind-150-billion-fortune-and-a-legacy-built-on-long-term-investing/articleshow/136437225.cms"
     },
     {
-      "title": "'Do not ignore this': Big Tech warns world to adopt advanced encryption as AI advances",
+      "title": "Gold little changed ahead of US payrolls data",
       "tag": "BTC",
       "ago": "1日前",
-      "url": "https://uk.finance.yahoo.com/news/us-tech-companies-tell-organizations-052829924.html"
+      "url": "https://m.economictimes.com/markets/commodities/news/gold-little-changed-ahead-of-us-payrolls-data/articleshow/136437703.cms"
     },
     {
-      "title": "Bitcoin crashes to two-year low as quantum fears mount and nearly $2 billion in crypto bets unravel",
+      "title": "Bitcoin plunges to 2-year low as AI encryption warnings spark ‘panic’",
       "tag": "BTC",
       "ago": "1日前",
-      "url": "https://cryptoslate.com/bitcoin-crashes-to-two-year-low-as-quantum-fears-mount-and-nearly-2-billion-in-crypto-bets-unravel/"
+      "url": "https://biztoc.com/x/b9c78f7ab877cc9a"
     },
     {
-      "title": "A Gift Guide for Everyone, No One, and Karen, Who Has Dementia",
+      "title": "Economic Digest: A Snapshot of Nepal’s Business News",
       "tag": "金",
       "ago": "1日前",
-      "url": "https://longreads.com/2026/12/03/christmas-holiday-gift-guide-dementia/"
+      "url": "https://english.khabarhub.com/2026/04/577902/"
     },
     {
-      "title": "Citi expects Fed to hike rates by 25 bps in January after likely December increase",
-      "tag": "経済",
+      "title": "No division of UP till 2051, says Amit Shah, settles speculation about the split",
+      "tag": "金",
       "ago": "1日前",
-      "url": "https://m.economictimes.com/markets/us-stocks/wall-street-guide/citi-expects-fed-to-hike-rates-by-25-bps-in-january-after-likely-december-increase/articleshow/136411946.cms"
+      "url": "https://timesofindia.indiatimes.com/city/lucknow/no-division-of-up-till-2051-says-shah-settles-speculation-about-the-split/articleshow/136433418.cms"
     },
     {
-      "title": "Gold price expectations: How US jobs data impacted the yellow metal; here's what investors should look out for",
+      "title": "Dollar heads for sixth weekly gain as bets on Fed tightening grow",
       "tag": "経済",
       "ago": "1日前",
-      "url": "https://www.livemint.com/money/gold-price-expectations-how-us-jobs-data-impacted-the-yellow-metal-heres-what-investors-should-look-out-for-11796280655519.html"
+      "url": "https://m.economictimes.com/markets/forex/forex-news/dollar-heads-for-sixth-weekly-gain-as-bets-on-fed-tightening-grow/articleshow/136437930.cms"
     }
   ],
   "summary": "毎朝自動更新中。価格データはyfinance・CoinGeckoより取得。",
   "history": {
     "sp500": {
       "dates": [
-        "10/22",
         "10/23",
         "10/26",
         "10/27",
@@ -107,10 +103,10 @@
         "11/30",
         "12/1",
         "12/2",
-        "12/3"
+        "12/3",
+        "12/4"
       ],
       "values": [
-        7663.43,
         7623.68,
         7676.77,
         7722.6,
@@ -139,7 +135,8 @@
         7344.73,
         7404.2,
         7401.26,
-        7405.98
+        7405.98,
+        7297.07
       ]
     },
     "gold": {
@@ -203,7 +200,7 @@
         3627.7,
         3679.5,
         3770.9,
-        3663.2
+        3820.1
       ]
     },
     "usdjpy": {
@@ -269,12 +266,11 @@
         159.61,
         160.71,
         160.58,
-        161.03
+        160.93
       ]
     },
     "nasdaq": {
       "dates": [
-        "10/22",
         "10/23",
         "10/26",
         "10/27",
@@ -303,10 +299,10 @@
         "11/30",
         "12/1",
         "12/2",
-        "12/3"
+        "12/3",
+        "12/4"
       ],
       "values": [
-        26008.86,
         25955.34,
         26169.38,
         26477.81,
@@ -335,7 +331,8 @@
         24479.21,
         24800.05,
         24689.01,
-        24773.02
+        24773.02,
+        24186.78
       ]
     }
   }
