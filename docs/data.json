@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05 02:42 UTC",
+  "updated_at": "2026-12-06 01:57 UTC",
   "prices": {
     "sp500": {
       "price": 7297.07,
@@ -10,8 +10,8 @@
       "change_pct": -2.37
     },
     "gold": {
-      "price": 3820.1,
-      "change_pct": 1.3
+      "price": 3783.3,
+      "change_pct": 0.33
     },
     "usdjpy": {
       "price": 160.93,
@@ -29,46 +29,52 @@
   },
   "news": [
     {
-      "title": "Warren Buffett: How the 'Sage of Omaha' represents the best of American capitalism",
+      "title": "US stocks tumble as AI-trade jitters intensify, Nvidia slides",
       "tag": "株式",
       "ago": "1日前",
-      "url": "https://www.livemint.com/opinion/online-views/warren-buffett-how-the-sage-of-omaha-represents-the-best-of-american-capitalism-11796313576266.html"
+      "url": "https://www.moneycontrol.com/news/business/markets/us-stocks-tumble-as-ai-trade-jitters-intensify-nvidia-slides-14096514.html"
     },
     {
-      "title": "Warren Buffett leaves behind $150 billion fortune and a legacy built on long-term investing",
+      "title": "Citi resets 2027 S&P 500 target, predicts second-half Fed pivot",
       "tag": "株式",
       "ago": "1日前",
-      "url": "https://m.economictimes.com/news/international/world-news/warren-buffett-leaves-behind-150-billion-fortune-and-a-legacy-built-on-long-term-investing/articleshow/136437225.cms"
+      "url": "https://biztoc.com/x/f57c8d4a37746e8e"
     },
     {
-      "title": "Gold little changed ahead of US payrolls data",
+      "title": "Michael Saylor brushes off bitcoin quantum panic as Strategy's 852,500-token portfolio sinks $23 billion underwater",
       "tag": "BTC",
       "ago": "1日前",
-      "url": "https://m.economictimes.com/markets/commodities/news/gold-little-changed-ahead-of-us-payrolls-data/articleshow/136437703.cms"
+      "url": "https://biztoc.com/x/bac97fa3eb4de14c"
     },
     {
-      "title": "Bitcoin plunges to 2-year low as AI encryption warnings spark ‘panic’",
+      "title": "Bitcoin is down 60% from its peak. This time, the threat is different.",
       "tag": "BTC",
       "ago": "1日前",
-      "url": "https://biztoc.com/x/b9c78f7ab877cc9a"
+      "url": "https://finance.yahoo.com/markets/crypto/article/bitcoin-plunges-below-43000-as-quantum-computing-fears-mount-235705075.html"
     },
     {
-      "title": "Economic Digest: A Snapshot of Nepal’s Business News",
+      "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
       "tag": "金",
       "ago": "1日前",
-      "url": "https://english.khabarhub.com/2026/04/577902/"
+      "url": "https://andonlabs.com/evals/mmm-bench"
     },
     {
-      "title": "No division of UP till 2051, says Amit Shah, settles speculation about the split",
+      "title": "Speaker Narwekar inspects drought-hit fields, assures farmers of raising concerns in winter session",
       "tag": "金",
       "ago": "1日前",
-      "url": "https://timesofindia.indiatimes.com/city/lucknow/no-division-of-up-till-2051-says-shah-settles-speculation-about-the-split/articleshow/136433418.cms"
+      "url": "https://timesofindia.indiatimes.com/city/nagpur/speaker-narwekar-inspects-drought-hit-fields-assures-farmers-of-raising-concerns-in-winter-session/articleshow/136464418.cms"
     },
     {
-      "title": "Dollar heads for sixth weekly gain as bets on Fed tightening grow",
+      "title": "Wall Street records sharp drop as Nvidia sparks fresh AI worries",
       "tag": "経済",
       "ago": "1日前",
-      "url": "https://m.economictimes.com/markets/forex/forex-news/dollar-heads-for-sixth-weekly-gain-as-bets-on-fed-tightening-grow/articleshow/136437930.cms"
+      "url": "https://www.freemalaysiatoday.com/category/business/2026/12/05/wall-street-records-sharp-drop-as-nvidia-sparks-fresh-ai-worries"
+    },
+    {
+      "title": "Bitcoin falls below US$50,000 for the first time since 2024",
+      "tag": "経済",
+      "ago": "1日前",
+      "url": "https://www.freemalaysiatoday.com/category/highlight/2026/12/05/bitcoin-falls-below-us-50-000-for-the-first-time-since-2024"
     }
   ],
   "summary": "毎朝自動更新中。価格データはyfinance・CoinGeckoより取得。",
@@ -200,7 +206,7 @@
         3627.7,
         3679.5,
         3770.9,
-        3820.1
+        3783.3
       ]
     },
     "usdjpy": {
