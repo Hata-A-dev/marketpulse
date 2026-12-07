@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06 01:57 UTC",
+  "updated_at": "2026-12-07 02:08 UTC",
   "prices": {
     "sp500": {
       "price": 7297.07,
@@ -10,12 +10,12 @@
       "change_pct": -2.37
     },
     "gold": {
-      "price": 3783.3,
-      "change_pct": 0.33
+      "price": 3787.2,
+      "change_pct": 0.1
     },
     "usdjpy": {
-      "price": 160.93,
-      "change_pct": 0.22
+      "price": 160.86,
+      "change_pct": -0.04
     },
     "vix": {
       "price": 21.67,
@@ -29,52 +29,52 @@
   },
   "news": [
     {
-      "title": "US stocks tumble as AI-trade jitters intensify, Nvidia slides",
+      "title": "event-trading-system added to PyPI",
       "tag": "株式",
       "ago": "1日前",
-      "url": "https://www.moneycontrol.com/news/business/markets/us-stocks-tumble-as-ai-trade-jitters-intensify-nvidia-slides-14096514.html"
+      "url": "https://pypi.org/project/event-trading-system/"
     },
     {
-      "title": "Citi resets 2027 S&P 500 target, predicts second-half Fed pivot",
+      "title": "OpenAI revelation rattles Wall Street",
       "tag": "株式",
       "ago": "1日前",
-      "url": "https://biztoc.com/x/f57c8d4a37746e8e"
+      "url": "https://biztoc.com/x/ad659ea495d6dc6b"
     },
     {
-      "title": "Michael Saylor brushes off bitcoin quantum panic as Strategy's 852,500-token portfolio sinks $23 billion underwater",
+      "title": "Ahmedabad: Class-8-pass man uses AI to pull off Rs 1.6 crore Bitcoin con",
       "tag": "BTC",
       "ago": "1日前",
-      "url": "https://biztoc.com/x/bac97fa3eb4de14c"
+      "url": "https://timesofindia.indiatimes.com/city/ahmedabad/ahmedabad-class-8-pass-man-uses-ai-to-pull-off-rs-1-6-crore-bitcoin-con/articleshow/136488010.cms"
     },
     {
-      "title": "Bitcoin is down 60% from its peak. This time, the threat is different.",
+      "title": "In the wreckage of Crypto, a warning for Wall Street’s tech boom",
       "tag": "BTC",
       "ago": "1日前",
-      "url": "https://finance.yahoo.com/markets/crypto/article/bitcoin-plunges-below-43000-as-quantum-computing-fears-mount-235705075.html"
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/in-the-wreckage-of-crypto-a-warning-for-wall-street-s-tech-boom"
     },
     {
-      "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
+      "title": "Nvidia's 10-Q delay adds to investor anxiety over Huang testimony",
       "tag": "金",
       "ago": "1日前",
-      "url": "https://andonlabs.com/evals/mmm-bench"
+      "url": "https://www.cnbc.com/2026/12/05/nvidia-10-q-delay-investors.html"
     },
     {
-      "title": "Speaker Narwekar inspects drought-hit fields, assures farmers of raising concerns in winter session",
+      "title": "UP’s economy grows three times in past decade",
       "tag": "金",
       "ago": "1日前",
-      "url": "https://timesofindia.indiatimes.com/city/nagpur/speaker-narwekar-inspects-drought-hit-fields-assures-farmers-of-raising-concerns-in-winter-session/articleshow/136464418.cms"
+      "url": "https://timesofindia.indiatimes.com/city/lucknow/ups-economy-grows-three-times-in-past-decade/articleshow/136489176.cms"
     },
     {
-      "title": "Wall Street records sharp drop as Nvidia sparks fresh AI worries",
+      "title": "Family on five per cent Home Guarantee Scheme could ‘skip Christmas’ as rates and inflation pressure bites hard",
       "tag": "経済",
       "ago": "1日前",
-      "url": "https://www.freemalaysiatoday.com/category/business/2026/12/05/wall-street-records-sharp-drop-as-nvidia-sparks-fresh-ai-worries"
+      "url": "https://7news.com.au/business/housing/family-on-five-per-cent-home-guarantee-scheme-could-skip-christmas-as-rates-and-inflation-pressure-bites-hard-c-23254428"
     },
     {
-      "title": "Bitcoin falls below US$50,000 for the first time since 2024",
+      "title": "Alan Kohler: A lot of people are in deep trouble, but the answer depends on who you are",
       "tag": "経済",
       "ago": "1日前",
-      "url": "https://www.freemalaysiatoday.com/category/highlight/2026/12/05/bitcoin-falls-below-us-50-000-for-the-first-time-since-2024"
+      "url": "https://www.smh.com.au/business/the-economy/alan-kohler-a-lot-of-people-are-in-deep-trouble-it-depends-on-who-you-are-20261206-p61jsf.html"
     }
   ],
   "summary": "毎朝自動更新中。価格データはyfinance・CoinGeckoより取得。",
@@ -175,7 +175,8 @@
         "12/1",
         "12/2",
         "12/3",
-        "12/4"
+        "12/4",
+        "12/6"
       ],
       "values": [
         4038.4,
@@ -206,12 +207,12 @@
         3627.7,
         3679.5,
         3770.9,
-        3783.3
+        3783.3,
+        3787.2
       ]
     },
     "usdjpy": {
       "dates": [
-        "10/26",
         "10/27",
         "10/28",
         "10/29",
@@ -240,10 +241,10 @@
         "12/1",
         "12/2",
         "12/3",
-        "12/4"
+        "12/4",
+        "12/7"
       ],
       "values": [
-        156.83,
         157.53,
         157.99,
         157.83,
@@ -272,7 +273,8 @@
         159.61,
         160.71,
         160.58,
-        160.93
+        160.93,
+        160.85
       ]
     },
     "nasdaq": {
