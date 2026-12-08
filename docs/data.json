@@ -1,87 +1,86 @@
 {
-  "updated_at": "2026-12-07 02:08 UTC",
+  "updated_at": "2026-12-08 06:55 UTC",
   "prices": {
     "sp500": {
-      "price": 7297.07,
-      "change_pct": -1.47
+      "price": 7222.54,
+      "change_pct": -1.02
     },
     "nasdaq": {
-      "price": 24186.78,
-      "change_pct": -2.37
+      "price": 23826.04,
+      "change_pct": -1.49
     },
     "gold": {
-      "price": 3787.2,
-      "change_pct": 0.1
+      "price": 3808.0,
+      "change_pct": 0.61
     },
     "usdjpy": {
-      "price": 160.86,
-      "change_pct": -0.04
+      "price": 160.47,
+      "change_pct": -0.17
     },
     "vix": {
-      "price": 21.67,
-      "change_pct": 17.39
+      "price": 23.26,
+      "change_pct": 7.34
     },
     "usbond": {
-      "price": 5.02,
-      "change_pct": -1.18
+      "price": 5.0,
+      "change_pct": -0.4
     },
     "btc": {}
   },
   "news": [
     {
-      "title": "event-trading-system added to PyPI",
+      "title": "Wall Street’s new 23-hour trading day gets underway in Asia",
       "tag": "株式",
       "ago": "1日前",
-      "url": "https://pypi.org/project/event-trading-system/"
+      "url": "https://www.bloomberg.com/news/articles/2026-12-06/wall-street-s-new-trading-day-begins-monday-morning-in-asia"
     },
     {
-      "title": "OpenAI revelation rattles Wall Street",
+      "title": "New Era For Wall Street: U.S. Stocks Begin Trading For 23 Hours A Day",
       "tag": "株式",
       "ago": "1日前",
-      "url": "https://biztoc.com/x/ad659ea495d6dc6b"
+      "url": "https://www.huffpost.com/entry/us-stocks-trading-23-hours-a-day_n_6b162636e4b0a71739b27ec1"
     },
     {
-      "title": "Ahmedabad: Class-8-pass man uses AI to pull off Rs 1.6 crore Bitcoin con",
+      "title": "The Real Reason Bitcoin is Being Taken Down (And Who’s Behind It)",
       "tag": "BTC",
       "ago": "1日前",
-      "url": "https://timesofindia.indiatimes.com/city/ahmedabad/ahmedabad-class-8-pass-man-uses-ai-to-pull-off-rs-1-6-crore-bitcoin-con/articleshow/136488010.cms"
+      "url": "https://www.naturalnews.com/2026-12-07-the-real-reason-bitcoin-being-taken-down.html"
     },
     {
-      "title": "In the wreckage of Crypto, a warning for Wall Street’s tech boom",
+      "title": "Bitcoin hovers near lowest in almost 3 years, hurt by AI threat to encryption",
       "tag": "BTC",
       "ago": "1日前",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-04/in-the-wreckage-of-crypto-a-warning-for-wall-street-s-tech-boom"
+      "url": "https://m.economictimes.com/tech/technology/bitcoin-hovers-near-lowest-in-almost-3-years-hurt-by-ai-threat-to-encryption/articleshow/136515763.cms"
     },
     {
-      "title": "Nvidia's 10-Q delay adds to investor anxiety over Huang testimony",
+      "title": "Gold price prediction today: What's the gold outlook for December 7, 2026 week?",
       "tag": "金",
       "ago": "1日前",
-      "url": "https://www.cnbc.com/2026/12/05/nvidia-10-q-delay-investors.html"
+      "url": "https://timesofindia.indiatimes.com/business/india-business/gold-price-prediction-today-what-is-the-gold-rate-outlook-for-december-07-2026-week-should-you-buy-or-sell-mcx-gold-us-iran-war-middle-east-us-fed-rate-hike/articleshow/136516895.cms"
     },
     {
-      "title": "UP’s economy grows three times in past decade",
+      "title": "Gold falls as firm dollar shifts focus to Fed meeting",
       "tag": "金",
       "ago": "1日前",
-      "url": "https://timesofindia.indiatimes.com/city/lucknow/ups-economy-grows-three-times-in-past-decade/articleshow/136489176.cms"
+      "url": "https://www.thehindubusinessline.com/markets/gold/gold-falls-as-firm-dollar-shifts-focus-to-fed-meeting/article71785728.ece"
     },
     {
-      "title": "Family on five per cent Home Guarantee Scheme could ‘skip Christmas’ as rates and inflation pressure bites hard",
+      "title": "Trump Says US Economy Needs ‘A Giant Rate Cut’ – But Markets See Another Fed Hike Coming This Week - Yahoo Finance",
       "tag": "経済",
       "ago": "1日前",
-      "url": "https://7news.com.au/business/housing/family-on-five-per-cent-home-guarantee-scheme-could-skip-christmas-as-rates-and-inflation-pressure-bites-hard-c-23254428"
+      "url": "https://slashdot.org/firehose.pl?op=view&id=186989903"
     },
     {
-      "title": "Alan Kohler: A lot of people are in deep trouble, but the answer depends on who you are",
+      "title": "Bellevue Gold Shares Rise 6% as Bullion Rebound Boosts WA Miner Chasing Higher Output From Underground Mine",
       "tag": "経済",
       "ago": "1日前",
-      "url": "https://www.smh.com.au/business/the-economy/alan-kohler-a-lot-of-people-are-in-deep-trouble-it-depends-on-who-you-are-20261206-p61jsf.html"
+      "url": "https://www.ibtimes.com.au/bellevue-gold-shares-rise-gold-prices-australian-miners-1879934"
     }
   ],
   "summary": "毎朝自動更新中。価格データはyfinance・CoinGeckoより取得。",
   "history": {
     "sp500": {
       "dates": [
-        "10/23",
         "10/26",
         "10/27",
         "10/28",
@@ -110,10 +109,10 @@
         "12/1",
         "12/2",
         "12/3",
-        "12/4"
+        "12/4",
+        "12/7"
       ],
       "values": [
-        7623.68,
         7676.77,
         7722.6,
         7743.98,
@@ -142,13 +141,12 @@
         7404.2,
         7401.26,
         7405.98,
-        7297.07
+        7297.07,
+        7222.54
       ]
     },
     "gold": {
       "dates": [
-        "10/26",
-        "10/27",
         "10/28",
         "10/29",
         "10/30",
@@ -176,11 +174,10 @@
         "12/2",
         "12/3",
         "12/4",
-        "12/6"
+        "12/7",
+        "12/8"
       ],
       "values": [
-        4038.4,
-        4074.6,
         4051.6,
         4031.4,
         3898.9,
@@ -208,12 +205,12 @@
         3679.5,
         3770.9,
         3783.3,
-        3787.2
+        3784.8,
+        3808.0
       ]
     },
     "usdjpy": {
       "dates": [
-        "10/27",
         "10/28",
         "10/29",
         "10/30",
@@ -242,10 +239,10 @@
         "12/2",
         "12/3",
         "12/4",
-        "12/7"
+        "12/7",
+        "12/8"
       ],
       "values": [
-        157.53,
         157.99,
         157.83,
         157.8,
@@ -274,12 +271,12 @@
         160.71,
         160.58,
         160.93,
-        160.85
+        160.74,
+        160.47
       ]
     },
     "nasdaq": {
       "dates": [
-        "10/23",
         "10/26",
         "10/27",
         "10/28",
@@ -308,10 +305,10 @@
         "12/1",
         "12/2",
         "12/3",
-        "12/4"
+        "12/4",
+        "12/7"
       ],
       "values": [
-        25955.34,
         26169.38,
         26477.81,
         26549.85,
@@ -340,7 +337,8 @@
         24800.05,
         24689.01,
         24773.02,
-        24186.78
+        24186.78,
+        23826.04
       ]
     }
   }
