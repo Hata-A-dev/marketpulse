@@ -1,87 +1,86 @@
 {
-  "updated_at": "2026-12-08 06:55 UTC",
+  "updated_at": "2026-12-09 05:11 UTC",
   "prices": {
     "sp500": {
-      "price": 7222.54,
-      "change_pct": -1.02
+      "price": 7257.08,
+      "change_pct": 0.48
     },
     "nasdaq": {
-      "price": 23826.04,
-      "change_pct": -1.49
+      "price": 24026.11,
+      "change_pct": 0.84
     },
     "gold": {
-      "price": 3808.0,
-      "change_pct": 0.61
+      "price": 3805.0,
+      "change_pct": 0.21
     },
     "usdjpy": {
-      "price": 160.47,
-      "change_pct": -0.17
+      "price": 160.97,
+      "change_pct": 0.4
     },
     "vix": {
-      "price": 23.26,
-      "change_pct": 7.34
+      "price": 21.83,
+      "change_pct": -6.15
     },
     "usbond": {
       "price": 5.0,
-      "change_pct": -0.4
+      "change_pct": 0.0
     },
     "btc": {}
   },
   "news": [
     {
-      "title": "Wall Street’s new 23-hour trading day gets underway in Asia",
+      "title": "49% Of U.S. Adults Have Cut Back on Necessities Such as Gas and Groceries To Pay for Medical Care or Medicine",
       "tag": "株式",
       "ago": "1日前",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-06/wall-street-s-new-trading-day-begins-monday-morning-in-asia"
+      "url": "https://www.lewrockwell.com/2026/12/michael-snyder/49-of-u-s-adults-have-cut-back-on-necessities-such-as-gas-and-groceries-to-pay-for-medical-care-or-medicine/"
     },
     {
-      "title": "New Era For Wall Street: U.S. Stocks Begin Trading For 23 Hours A Day",
+      "title": "US Stock Market Live Updates: US stock futures edge lower as Wall Street extends losing streak; Tesla and Nvidia tumble",
       "tag": "株式",
       "ago": "1日前",
-      "url": "https://www.huffpost.com/entry/us-stocks-trading-23-hours-a-day_n_6b162636e4b0a71739b27ec1"
+      "url": "https://m.economictimes.com/markets/us-stocks/wall-street-guide/dow-jones-today-live-updates-us-stock-market-nasdaq-sp-500-tesla-nvidia-ai-stocks-earnings-treasury-yield-news-8th-december-2026/liveblog/136546832.cms"
     },
     {
-      "title": "The Real Reason Bitcoin is Being Taken Down (And Who’s Behind It)",
+      "title": "Amid fears of new-age tech, Bitcoin recovers from 3-year low",
       "tag": "BTC",
       "ago": "1日前",
-      "url": "https://www.naturalnews.com/2026-12-07-the-real-reason-bitcoin-being-taken-down.html"
+      "url": "https://m.economictimes.com/markets/cryptocurrency/crypto-news/amid-fears-of-new-age-tech-bitcoin-recovers-from-3-year-low/articleshow/136546192.cms"
     },
     {
-      "title": "Bitcoin hovers near lowest in almost 3 years, hurt by AI threat to encryption",
+      "title": "BlackRock, Coinbase, Galaxy Back Bitcoin Post-Quantum Signature Push",
       "tag": "BTC",
       "ago": "1日前",
-      "url": "https://m.economictimes.com/tech/technology/bitcoin-hovers-near-lowest-in-almost-3-years-hurt-by-ai-threat-to-encryption/articleshow/136515763.cms"
+      "url": "https://dailyhodl.com/2026/12/07/blackrock-coinbase-galaxy-back-bitcoin-post-quantum-signature-push/"
     },
     {
-      "title": "Gold price prediction today: What's the gold outlook for December 7, 2026 week?",
+      "title": "No political divides on national security, only Team India: Rajnath",
       "tag": "金",
       "ago": "1日前",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/gold-price-prediction-today-what-is-the-gold-rate-outlook-for-december-07-2026-week-should-you-buy-or-sell-mcx-gold-us-iran-war-middle-east-us-fed-rate-hike/articleshow/136516895.cms"
+      "url": "https://timesofindia.indiatimes.com/city/hyderabad/no-political-divides-on-national-security-only-team-india-rajnath/articleshow/136540406.cms"
     },
     {
-      "title": "Gold falls as firm dollar shifts focus to Fed meeting",
+      "title": "Economic Digest: A Snapshot of Nepal’s Business News",
       "tag": "金",
       "ago": "1日前",
-      "url": "https://www.thehindubusinessline.com/markets/gold/gold-falls-as-firm-dollar-shifts-focus-to-fed-meeting/article71785728.ece"
+      "url": "https://english.khabarhub.com/2026/08/578370/"
     },
     {
-      "title": "Trump Says US Economy Needs ‘A Giant Rate Cut’ – But Markets See Another Fed Hike Coming This Week - Yahoo Finance",
+      "title": "Fed interest rate hike anticipated with inflation remaining stubbornly persistent",
       "tag": "経済",
       "ago": "1日前",
-      "url": "https://slashdot.org/firehose.pl?op=view&id=186989903"
+      "url": "https://apnews.com/article/federal-reserve-inflation-trump-f0124787a6628befee2be98e9ec5fd77"
     },
     {
-      "title": "Bellevue Gold Shares Rise 6% as Bullion Rebound Boosts WA Miner Chasing Higher Output From Underground Mine",
+      "title": "RBA holds steady as it faces a tricky balancing act between jobs and inflation",
       "tag": "経済",
       "ago": "1日前",
-      "url": "https://www.ibtimes.com.au/bellevue-gold-shares-rise-gold-prices-australian-miners-1879934"
+      "url": "https://theconversation.com/rba-holds-steady-as-it-faces-a-tricky-balancing-act-between-jobs-and-inflation-298250"
     }
   ],
   "summary": "毎朝自動更新中。価格データはyfinance・CoinGeckoより取得。",
   "history": {
     "sp500": {
       "dates": [
-        "10/26",
         "10/27",
         "10/28",
         "10/29",
@@ -110,10 +109,10 @@
         "12/2",
         "12/3",
         "12/4",
-        "12/7"
+        "12/7",
+        "12/8"
       ],
       "values": [
-        7676.77,
         7722.6,
         7743.98,
         7720.39,
@@ -142,12 +141,12 @@
         7401.26,
         7405.98,
         7297.07,
-        7222.54
+        7222.54,
+        7257.08
       ]
     },
     "gold": {
       "dates": [
-        "10/28",
         "10/29",
         "10/30",
         "11/2",
@@ -175,10 +174,10 @@
         "12/3",
         "12/4",
         "12/7",
-        "12/8"
+        "12/8",
+        "12/9"
       ],
       "values": [
-        4051.6,
         4031.4,
         3898.9,
         3969.6,
@@ -206,12 +205,12 @@
         3770.9,
         3783.3,
         3784.8,
-        3808.0
+        3797.1,
+        3805.0
       ]
     },
     "usdjpy": {
       "dates": [
-        "10/28",
         "10/29",
         "10/30",
         "11/2",
@@ -240,10 +239,10 @@
         "12/3",
         "12/4",
         "12/7",
-        "12/8"
+        "12/8",
+        "12/9"
       ],
       "values": [
-        157.99,
         157.83,
         157.8,
         157.68,
@@ -272,12 +271,12 @@
         160.58,
         160.93,
         160.74,
-        160.47
+        160.33,
+        160.97
       ]
     },
     "nasdaq": {
       "dates": [
-        "10/26",
         "10/27",
         "10/28",
         "10/29",
@@ -306,10 +305,10 @@
         "12/2",
         "12/3",
         "12/4",
-        "12/7"
+        "12/7",
+        "12/8"
       ],
       "values": [
-        26169.38,
         26477.81,
         26549.85,
         26184.72,
@@ -338,7 +337,8 @@
         24689.01,
         24773.02,
         24186.78,
-        23826.04
+        23826.04,
+        24026.11
       ]
     }
   }
