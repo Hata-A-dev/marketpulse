@@ -1,87 +1,89 @@
 {
-  "updated_at": "2026-12-09 05:11 UTC",
+  "updated_at": "2026-12-10 09:05 UTC",
   "prices": {
     "sp500": {
-      "price": 7257.08,
-      "change_pct": 0.48
+      "price": 7258.07,
+      "change_pct": 0.01
     },
     "nasdaq": {
-      "price": 24026.11,
-      "change_pct": 0.84
+      "price": 24063.38,
+      "change_pct": 0.16
     },
     "gold": {
-      "price": 3805.0,
-      "change_pct": 0.21
+      "price": 3789.9,
+      "change_pct": -0.31
     },
     "usdjpy": {
-      "price": 160.97,
-      "change_pct": 0.4
+      "price": 161.18,
+      "change_pct": 0.28
     },
     "vix": {
-      "price": 21.83,
-      "change_pct": -6.15
+      "price": 22.01,
+      "change_pct": 6.17
     },
     "usbond": {
-      "price": 5.0,
-      "change_pct": 0.0
+      "price": 4.94,
+      "change_pct": -1.2
     },
-    "btc": {}
+    "btc": {
+      "price": 47601.0,
+      "change_pct": -5.59
+    }
   },
   "news": [
     {
-      "title": "49% Of U.S. Adults Have Cut Back on Necessities Such as Gas and Groceries To Pay for Medical Care or Medicine",
+      "title": "Stock futures slip as traders await Fed interest rate decision: Live updates - CNBC",
       "tag": "株式",
       "ago": "1日前",
-      "url": "https://www.lewrockwell.com/2026/12/michael-snyder/49-of-u-s-adults-have-cut-back-on-necessities-such-as-gas-and-groceries-to-pay-for-medical-care-or-medicine/"
+      "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMid0FVX3lxTE1BWlQ0QWdUZGJhV0ZSbENBSWlJcWp0Vi1TeEpGTEhINVlYV2t4SmNoc0NLZV9keW5XRFU2S1daSGtZbmZmZ1JmSS10VG5EbEIyQjMwRWxhWTNqQmNKNW5qZkE2OXpfYlVyZDZ1VUo3Z0VWeDdkN29j?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jA3Vn3eeExUk5559uD3-IOT8u_LW3v2FksQxhzM0PnRrCI9CaMjOov8ny9-sQp7d972VQ2sG2gQgvCnlcIw29qSoQOnRuOb"
     },
     {
-      "title": "US Stock Market Live Updates: US stock futures edge lower as Wall Street extends losing streak; Tesla and Nvidia tumble",
+      "title": "What's driving Microsoft's latest stock market rally?",
       "tag": "株式",
       "ago": "1日前",
-      "url": "https://m.economictimes.com/markets/us-stocks/wall-street-guide/dow-jones-today-live-updates-us-stock-market-nasdaq-sp-500-tesla-nvidia-ai-stocks-earnings-treasury-yield-news-8th-december-2026/liveblog/136546832.cms"
+      "url": "https://m.economictimes.com/markets/us-stocks/wall-street-guide/whats-driving-microsofts-latest-stock-market-rally/microsoft-stock-jumps-nearly-4-as-tech-shares-rebound/slideshow/136583951.cms"
     },
     {
-      "title": "Amid fears of new-age tech, Bitcoin recovers from 3-year low",
+      "title": "Bitcoin ETFs draw $632M after six weeks of $7.8B in outflows",
       "tag": "BTC",
       "ago": "1日前",
-      "url": "https://m.economictimes.com/markets/cryptocurrency/crypto-news/amid-fears-of-new-age-tech-bitcoin-recovers-from-3-year-low/articleshow/136546192.cms"
+      "url": "https://cointelegraph.com/markets/bitcoin-etfs-632-million-inflow-six-week-selling"
     },
     {
-      "title": "BlackRock, Coinbase, Galaxy Back Bitcoin Post-Quantum Signature Push",
+      "title": "Think Quantum Can Crack Bitcoin? BitGo Is Betting $4.75 Million It Can’t, and Crypto Punters See This Outcome",
       "tag": "BTC",
       "ago": "1日前",
-      "url": "https://dailyhodl.com/2026/12/07/blackrock-coinbase-galaxy-back-bitcoin-post-quantum-signature-push/"
+      "url": "https://biztoc.com/x/8440066649b290bd"
     },
     {
-      "title": "No political divides on national security, only Team India: Rajnath",
+      "title": "Maharashtra ratifies delimitation bill, CM Fadnavis thanks NCP patriarch Pawar",
       "tag": "金",
       "ago": "1日前",
-      "url": "https://timesofindia.indiatimes.com/city/hyderabad/no-political-divides-on-national-security-only-team-india-rajnath/articleshow/136540406.cms"
+      "url": "https://timesofindia.indiatimes.com/city/nagpur/maharashtra-ratifies-delimitation-bill-cm-fadnavis-thanks-ncp-patriarch-pawar/articleshow/136573632.cms"
     },
     {
-      "title": "Economic Digest: A Snapshot of Nepal’s Business News",
+      "title": "Airport will definitely come up at Hosur, says industries minister",
       "tag": "金",
       "ago": "1日前",
-      "url": "https://english.khabarhub.com/2026/08/578370/"
+      "url": "https://timesofindia.indiatimes.com/city/chennai/airport-will-definitely-come-up-at-hosur-says-industries-minister/articleshow/136570385.cms"
     },
     {
-      "title": "Fed interest rate hike anticipated with inflation remaining stubbornly persistent",
+      "title": "US Fed expected to raise rates in battle against sustained inflation",
       "tag": "経済",
       "ago": "1日前",
-      "url": "https://apnews.com/article/federal-reserve-inflation-trump-f0124787a6628befee2be98e9ec5fd77"
+      "url": "https://www.freemalaysiatoday.com/category/business/2026/12/09/us-fed-expected-to-raise-rates-in-battle-against-sustained-inflation"
     },
     {
-      "title": "RBA holds steady as it faces a tricky balancing act between jobs and inflation",
+      "title": "Trump emails Fed governors ahead of rate decision; why he wants borrowing costs down",
       "tag": "経済",
       "ago": "1日前",
-      "url": "https://theconversation.com/rba-holds-steady-as-it-faces-a-tricky-balancing-act-between-jobs-and-inflation-298250"
+      "url": "https://timesofindia.indiatimes.com/business/international-business/trump-emails-fed-governors-ahead-of-rate-decision-why-he-wants-borrowing-costs-down/articleshow/136585521.cms"
     }
   ],
   "summary": "毎朝自動更新中。価格データはyfinance・CoinGeckoより取得。",
   "history": {
     "sp500": {
       "dates": [
-        "10/27",
         "10/28",
         "10/29",
         "10/30",
@@ -110,10 +112,10 @@
         "12/3",
         "12/4",
         "12/7",
-        "12/8"
+        "12/8",
+        "12/9"
       ],
       "values": [
-        7722.6,
         7743.98,
         7720.39,
         7580.07,
@@ -142,12 +144,12 @@
         7405.98,
         7297.07,
         7222.54,
-        7257.08
+        7257.08,
+        7258.07
       ]
     },
     "gold": {
       "dates": [
-        "10/29",
         "10/30",
         "11/2",
         "11/3",
@@ -175,10 +177,10 @@
         "12/4",
         "12/7",
         "12/8",
-        "12/9"
+        "12/9",
+        "12/10"
       ],
       "values": [
-        4031.4,
         3898.9,
         3969.6,
         3940.4,
@@ -206,12 +208,12 @@
         3783.3,
         3784.8,
         3797.1,
-        3805.0
+        3801.8,
+        3790.3
       ]
     },
     "usdjpy": {
       "dates": [
-        "10/29",
         "10/30",
         "11/2",
         "11/3",
@@ -240,10 +242,10 @@
         "12/4",
         "12/7",
         "12/8",
-        "12/9"
+        "12/9",
+        "12/10"
       ],
       "values": [
-        157.83,
         157.8,
         157.68,
         157.91,
@@ -272,12 +274,12 @@
         160.93,
         160.74,
         160.33,
-        160.97
+        160.73,
+        161.18
       ]
     },
     "nasdaq": {
       "dates": [
-        "10/27",
         "10/28",
         "10/29",
         "10/30",
@@ -306,10 +308,10 @@
         "12/3",
         "12/4",
         "12/7",
-        "12/8"
+        "12/8",
+        "12/9"
       ],
       "values": [
-        26477.81,
         26549.85,
         26184.72,
         25437.0,
@@ -338,7 +340,8 @@
         24773.02,
         24186.78,
         23826.04,
-        24026.11
+        24026.11,
+        24063.38
       ]
     }
   }
