@@ -1,90 +1,83 @@
 {
-  "updated_at": "2026-12-10 09:05 UTC",
+  "updated_at": "2026-12-11 10:41 UTC",
   "prices": {
     "sp500": {
-      "price": 7258.07,
-      "change_pct": 0.01
+      "price": 7046.57,
+      "change_pct": -2.91
     },
     "nasdaq": {
-      "price": 24063.38,
-      "change_pct": 0.16
+      "price": 23334.34,
+      "change_pct": -3.03
     },
     "gold": {
-      "price": 3789.9,
-      "change_pct": -0.31
+      "price": 3747.0,
+      "change_pct": 0.03
     },
     "usdjpy": {
-      "price": 161.18,
-      "change_pct": 0.28
+      "price": 161.16,
+      "change_pct": 0.04
     },
     "vix": {
-      "price": 22.01,
-      "change_pct": 6.17
+      "price": 25.8,
+      "change_pct": -1.64
     },
     "usbond": {
-      "price": 4.94,
-      "change_pct": -1.2
+      "price": 4.93,
+      "change_pct": -0.2
     },
     "btc": {
-      "price": 47601.0,
-      "change_pct": -5.59
+      "price": 46696.0,
+      "change_pct": -0.39
     }
   },
   "news": [
     {
-      "title": "Stock futures slip as traders await Fed interest rate decision: Live updates - CNBC",
+      "title": "Nvidia discloses subpoena over Megaspeed and warns chip smuggling scandal may include ‘one customer’ in Taiwan",
       "tag": "株式",
       "ago": "1日前",
-      "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMid0FVX3lxTE1BWlQ0QWdUZGJhV0ZSbENBSWlJcWp0Vi1TeEpGTEhINVlYV2t4SmNoc0NLZV9keW5XRFU2S1daSGtZbmZmZ1JmSS10VG5EbEIyQjMwRWxhWTNqQmNKNW5qZkE2OXpfYlVyZDZ1VUo3Z0VWeDdkN29j?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jA3Vn3eeExUk5559uD3-IOT8u_LW3v2FksQxhzM0PnRrCI9CaMjOov8ny9-sQp7d972VQ2sG2gQgvCnlcIw29qSoQOnRuOb"
+      "url": "https://fortune.com/2026/12/10/nvidia-subpoena-megaspeed-one-customer-taiwan/"
     },
     {
-      "title": "What's driving Microsoft's latest stock market rally?",
+      "title": "Asian stocks climb and US futures fall after the Fed hikes rates",
       "tag": "株式",
       "ago": "1日前",
-      "url": "https://m.economictimes.com/markets/us-stocks/wall-street-guide/whats-driving-microsofts-latest-stock-market-rally/microsoft-stock-jumps-nearly-4-as-tech-shares-rebound/slideshow/136583951.cms"
+      "url": "https://www.click2houston.com/business/2026/12/10/asian-stocks-climb-and-us-futures-fall-after-the-fed-hikes-rates/"
     },
     {
-      "title": "Bitcoin ETFs draw $632M after six weeks of $7.8B in outflows",
+      "title": "Bitcoin Whale Reportedly Buys $177M in BTC Ahead of Crucial US CPI Release",
       "tag": "BTC",
       "ago": "1日前",
-      "url": "https://cointelegraph.com/markets/bitcoin-etfs-632-million-inflow-six-week-selling"
+      "url": "https://bitcoinfoundation.org/news/analysis/bitcoin-whale-reportedly-buys-177m-in-btc-ahead-of-crucial-us-cpi-release/"
     },
     {
-      "title": "Think Quantum Can Crack Bitcoin? BitGo Is Betting $4.75 Million It Can’t, and Crypto Punters See This Outcome",
+      "title": "Bitcoin and Crypto ‘Belong’ to Their Users: Cynthia Lummis Introduces New Bill to Protect ETF Investors in…",
       "tag": "BTC",
       "ago": "1日前",
-      "url": "https://biztoc.com/x/8440066649b290bd"
+      "url": "https://biztoc.com/x/09d75db68cea2c02"
     },
     {
-      "title": "Maharashtra ratifies delimitation bill, CM Fadnavis thanks NCP patriarch Pawar",
+      "title": "Students from Harvard, Oxford, Cambridge, Yale and Stanford among 500 Hindu Gen Z leaders heading to Mumbai; World Hindu Congress expects over 4,000 delegates from 60 countries in December",
       "tag": "金",
       "ago": "1日前",
-      "url": "https://timesofindia.indiatimes.com/city/nagpur/maharashtra-ratifies-delimitation-bill-cm-fadnavis-thanks-ncp-patriarch-pawar/articleshow/136573632.cms"
+      "url": "https://timesofindia.indiatimes.com/city/mumbai/students-from-harvard-oxford-cambridge-yale-and-stanford-among-500-hindu-gen-z-leaders-heading-to-mumbai-world-hindu-congress-expects-over-4000-delegates-from-60-countries-in-december/articleshow/136618375.cms"
     },
     {
-      "title": "Airport will definitely come up at Hosur, says industries minister",
-      "tag": "金",
-      "ago": "1日前",
-      "url": "https://timesofindia.indiatimes.com/city/chennai/airport-will-definitely-come-up-at-hosur-says-industries-minister/articleshow/136570385.cms"
-    },
-    {
-      "title": "US Fed expected to raise rates in battle against sustained inflation",
+      "title": "A reality check on AI: Consumers would rather see ads than pay for a subscription",
       "tag": "経済",
       "ago": "1日前",
-      "url": "https://www.freemalaysiatoday.com/category/business/2026/12/09/us-fed-expected-to-raise-rates-in-battle-against-sustained-inflation"
+      "url": "https://fortune.com/2026/12/10/consumers-rather-see-ads-than-pay-for-ai/"
     },
     {
-      "title": "Trump emails Fed governors ahead of rate decision; why he wants borrowing costs down",
+      "title": "Eurozone bond yields edge lower after US Treasury yields decline",
       "tag": "経済",
       "ago": "1日前",
-      "url": "https://timesofindia.indiatimes.com/business/international-business/trump-emails-fed-governors-ahead-of-rate-decision-why-he-wants-borrowing-costs-down/articleshow/136585521.cms"
+      "url": "https://m.economictimes.com/markets/stocks/news/eurozone-bond-yields-edge-lower-after-us-treasury-yields-decline/articleshow/136618400.cms"
     }
   ],
   "summary": "毎朝自動更新中。価格データはyfinance・CoinGeckoより取得。",
   "history": {
     "sp500": {
       "dates": [
-        "10/28",
         "10/29",
         "10/30",
         "11/2",
@@ -113,10 +106,10 @@
         "12/4",
         "12/7",
         "12/8",
-        "12/9"
+        "12/9",
+        "12/10"
       ],
       "values": [
-        7743.98,
         7720.39,
         7580.07,
         7541.4,
@@ -145,12 +138,12 @@
         7297.07,
         7222.54,
         7257.08,
-        7258.07
+        7258.07,
+        7046.57
       ]
     },
     "gold": {
       "dates": [
-        "10/30",
         "11/2",
         "11/3",
         "11/4",
@@ -178,10 +171,10 @@
         "12/7",
         "12/8",
         "12/9",
-        "12/10"
+        "12/10",
+        "12/11"
       ],
       "values": [
-        3898.9,
         3969.6,
         3940.4,
         4073.0,
@@ -209,12 +202,12 @@
         3784.8,
         3797.1,
         3801.8,
-        3790.3
+        3745.8,
+        3747.0
       ]
     },
     "usdjpy": {
       "dates": [
-        "10/30",
         "11/2",
         "11/3",
         "11/4",
@@ -243,10 +236,10 @@
         "12/7",
         "12/8",
         "12/9",
-        "12/10"
+        "12/10",
+        "12/11"
       ],
       "values": [
-        157.8,
         157.68,
         157.91,
         158.47,
@@ -275,12 +268,12 @@
         160.74,
         160.33,
         160.73,
-        161.18
+        161.09,
+        161.16
       ]
     },
     "nasdaq": {
       "dates": [
-        "10/28",
         "10/29",
         "10/30",
         "11/2",
@@ -309,10 +302,10 @@
         "12/4",
         "12/7",
         "12/8",
-        "12/9"
+        "12/9",
+        "12/10"
       ],
       "values": [
-        26549.85,
         26184.72,
         25437.0,
         25164.31,
@@ -341,7 +334,8 @@
         24186.78,
         23826.04,
         24026.11,
-        24063.38
+        24063.38,
+        23334.34
       ]
     }
   }
