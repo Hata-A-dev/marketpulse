@@ -1,84 +1,89 @@
 {
-  "updated_at": "2026-12-11 10:41 UTC",
+  "updated_at": "2026-12-12 10:48 UTC",
   "prices": {
     "sp500": {
-      "price": 7046.57,
-      "change_pct": -2.91
+      "price": 7066.17,
+      "change_pct": 0.28
     },
     "nasdaq": {
-      "price": 23334.34,
-      "change_pct": -3.03
+      "price": 23587.96,
+      "change_pct": 1.09
     },
     "gold": {
-      "price": 3747.0,
-      "change_pct": 0.03
+      "price": 3743.7,
+      "change_pct": -0.06
     },
     "usdjpy": {
-      "price": 161.16,
-      "change_pct": 0.04
+      "price": 161.56,
+      "change_pct": 0.29
     },
     "vix": {
-      "price": 25.8,
-      "change_pct": -1.64
+      "price": 23.25,
+      "change_pct": -11.36
     },
     "usbond": {
-      "price": 4.93,
-      "change_pct": -0.2
+      "price": 4.88,
+      "change_pct": -1.01
     },
     "btc": {
-      "price": 46696.0,
-      "change_pct": -0.39
+      "price": 47634.0,
+      "change_pct": 1.5
     }
   },
   "news": [
     {
-      "title": "Nvidia discloses subpoena over Megaspeed and warns chip smuggling scandal may include ‘one customer’ in Taiwan",
+      "title": "Since 2009, Even Buffett Didn’t Beat the Stock Market",
       "tag": "株式",
       "ago": "1日前",
-      "url": "https://fortune.com/2026/12/10/nvidia-subpoena-megaspeed-one-customer-taiwan/"
+      "url": "https://biztoc.com/x/ae20be8e902b27a0"
     },
     {
-      "title": "Asian stocks climb and US futures fall after the Fed hikes rates",
+      "title": "Stock market today: Dow, S&P 500, Nasdaq futures fall as investors go risk-off amid AI, Fed worries - Yahoo Finance",
       "tag": "株式",
       "ago": "1日前",
-      "url": "https://www.click2houston.com/business/2026/12/10/asian-stocks-climb-and-us-futures-fall-after-the-fed-hikes-rates/"
+      "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMirgFBVV95cUxPNzA3MW1qdE1xTnRMUzg1NXFkYmFnaTlfNFpBMG5VSXJWb3dhVnFSMHNiUUMxWC05Qm1Tb2l0SjZuS2Rsb0V2dlpldXEzM2l5X09GR0didE9oc0tlZm56eHFlSTFWeVZJTHNWbzRJNU5VQzZWeXVSQlpBNENpUFNsdkhaclhnbS1nbVhySUZSWFpQUEZNblVVUEs5dEk4NHJxZkkxeS1SWUhZd2J2WGc?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jCdBqt6ycbi2eETW1XXZBgvHj8G4pVM2HgzIR0rh0UBdQKJqrP71iFJLHGM1CqMVAQ2m_NsqMA9gTy7gAzXpo7o1cWBON2i"
     },
     {
-      "title": "Bitcoin Whale Reportedly Buys $177M in BTC Ahead of Crucial US CPI Release",
+      "title": "Bitcoin Faces $20K Bottom Warning as Kevin O’Leary Says Quantum Fears Could Prolong Market Decline",
       "tag": "BTC",
       "ago": "1日前",
-      "url": "https://bitcoinfoundation.org/news/analysis/bitcoin-whale-reportedly-buys-177m-in-btc-ahead-of-crucial-us-cpi-release/"
+      "url": "https://zycrypto.com/bitcoin-faces-20k-bottom-warning-as-kevin-oleary-says-quantum-fears-could-prolong-market-decline/"
     },
     {
-      "title": "Bitcoin and Crypto ‘Belong’ to Their Users: Cynthia Lummis Introduces New Bill to Protect ETF Investors in…",
+      "title": "Vitalik Buterin on Ethereum beyond crypto gains",
       "tag": "BTC",
       "ago": "1日前",
-      "url": "https://biztoc.com/x/09d75db68cea2c02"
+      "url": "https://www.straitstimes.com/business/what-if-the-future-of-crypto-isnt-just-about-making-money-ethereums-vitalik-buterin-weighs-in"
     },
     {
-      "title": "Students from Harvard, Oxford, Cambridge, Yale and Stanford among 500 Hindu Gen Z leaders heading to Mumbai; World Hindu Congress expects over 4,000 delegates from 60 countries in December",
+      "title": "Both Karnataka houses clear 'Cow Protection Bill' without discussion as BJP legislators storm well in cow masks, brand it 'licence to kill'; DK Shivakumar defends move",
       "tag": "金",
       "ago": "1日前",
-      "url": "https://timesofindia.indiatimes.com/city/mumbai/students-from-harvard-oxford-cambridge-yale-and-stanford-among-500-hindu-gen-z-leaders-heading-to-mumbai-world-hindu-congress-expects-over-4000-delegates-from-60-countries-in-december/articleshow/136618375.cms"
+      "url": "https://timesofindia.indiatimes.com/city/bengaluru/both-karnataka-houses-clear-cow-protection-bill-without-discussion-as-bjp-legislators-storm-well-in-cow-masks-brand-it-licence-to-kill-dk-shivakuar-defends-move/articleshow/136650700.cms"
     },
     {
-      "title": "A reality check on AI: Consumers would rather see ads than pay for a subscription",
-      "tag": "経済",
+      "title": "Economic Digest: A Snapshot of Nepal’s Business News",
+      "tag": "金",
       "ago": "1日前",
-      "url": "https://fortune.com/2026/12/10/consumers-rather-see-ads-than-pay-for-ai/"
+      "url": "https://english.khabarhub.com/2026/11/578805/"
     },
     {
-      "title": "Eurozone bond yields edge lower after US Treasury yields decline",
+      "title": "Gold hacked! The new-age threat making investors clutch the yellow metal in their hands",
       "tag": "経済",
       "ago": "1日前",
-      "url": "https://m.economictimes.com/markets/stocks/news/eurozone-bond-yields-edge-lower-after-us-treasury-yields-decline/articleshow/136618400.cms"
+      "url": "https://m.economictimes.com/industry/cons-products/fashion-/-cosmetics-/-jewellery/gold-hacked-the-new-age-threat-making-investors-clutch-the-yellow-metal-in-their-hands/articleshow/136650516.cms"
+    },
+    {
+      "title": "Americans Are More Worried About Heating Bills Than Christmas Gifts",
+      "tag": "経済",
+      "ago": "1日前",
+      "url": "https://www.nakedcapitalism.com/2026/12/americans-are-more-worried-about-heating-bills-than-christmas-gifts.html"
     }
   ],
   "summary": "毎朝自動更新中。価格データはyfinance・CoinGeckoより取得。",
   "history": {
     "sp500": {
       "dates": [
-        "10/29",
         "10/30",
         "11/2",
         "11/3",
@@ -107,10 +112,10 @@
         "12/7",
         "12/8",
         "12/9",
-        "12/10"
+        "12/10",
+        "12/11"
       ],
       "values": [
-        7720.39,
         7580.07,
         7541.4,
         7568.92,
@@ -139,7 +144,8 @@
         7222.54,
         7257.08,
         7258.07,
-        7046.57
+        7046.57,
+        7066.17
       ]
     },
     "gold": {
@@ -203,7 +209,7 @@
         3797.1,
         3801.8,
         3745.8,
-        3747.0
+        3743.7
       ]
     },
     "usdjpy": {
@@ -269,12 +275,11 @@
         160.33,
         160.73,
         161.09,
-        161.16
+        161.56
       ]
     },
     "nasdaq": {
       "dates": [
-        "10/29",
         "10/30",
         "11/2",
         "11/3",
@@ -303,10 +308,10 @@
         "12/7",
         "12/8",
         "12/9",
-        "12/10"
+        "12/10",
+        "12/11"
       ],
       "values": [
-        26184.72,
         25437.0,
         25164.31,
         25372.01,
@@ -335,7 +340,8 @@
         23826.04,
         24026.11,
         24063.38,
-        23334.34
+        23334.34,
+        23587.96
       ]
     }
   }
