@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13 08:55 UTC",
+  "updated_at": "2026-12-14 09:13 UTC",
   "prices": {
     "sp500": {
       "price": 7066.17,
@@ -9,53 +9,67 @@
       "price": 23587.96,
       "change_pct": 1.09
     },
-    "usdjpy": {
-      "price": 161.56,
-      "change_pct": 0.29
-    },
     "vix": {
-      "price": 23.25,
-      "change_pct": -11.36
+      "price": 22.93,
+      "change_pct": -1.38
     },
     "usbond": {
       "price": 4.88,
       "change_pct": -1.01
     },
     "btc": {
-      "price": 48388.0,
-      "change_pct": 1.65
+      "price": 46916.0,
+      "change_pct": -1.41
     }
   },
   "news": [
     {
-      "title": "U.S. Stocks Tumble as Investors Fear Fed Rate Hikes Could End Four-Year Bull Market",
+      "title": "Wall St week ahead: Investors look to tech earnings after bruising week",
       "tag": "株式",
       "ago": "1日前",
-      "url": "https://www.naturalnews.com/2026-12-12-us-stocks-tumble-investors-fear-rate-hikes.html"
+      "url": "https://www.business-standard.com/markets/news/wall-st-week-ahead-investors-look-to-tech-earnings-after-bruising-week-126121300190_1.html"
     },
     {
-      "title": "Bitcoin holders sent 99,000 BTC to exchanges as ETFs bled billions, so who was buying?",
+      "title": "Can Sensex, Nifty close 2026 on a strong note? 4 big factors that can steer D-Street this week",
+      "tag": "株式",
+      "ago": "1日前",
+      "url": "https://m.economictimes.com/markets/stocks/news/can-sensex-nifty-close-2026-on-a-strong-note-4-big-factors-that-can-steer-d-street-this-week/articleshow/136693793.cms"
+    },
+    {
+      "title": "SIP in 2026: Equity, gold, silver and crypto compared – Which asset delivered the highest returns over one year?",
       "tag": "BTC",
       "ago": "1日前",
-      "url": "https://cryptoslate.com/bitcoin-99000-btc-exchange-inflows-etf-outflows-buyers/"
+      "url": "https://www.livemint.com/money/personal-finance/sip-in-2026-equity-gold-silver-and-crypto-compared-which-asset-delivered-the-highest-returns-over-one-year-11797145295100.html"
     },
     {
-      "title": "Gold, Bitcoin, Nvidia & more: What Jefferies’ Chris Wood said in his latest GREED & fear report",
+      "title": "Bitcoin Whales Stay Active Below $50,000, but Are They Buying?",
       "tag": "BTC",
       "ago": "1日前",
-      "url": "https://m.economictimes.com/markets/stocks/news/gold-bitcoin-nvidia-amp-more-what-jefferies-chris-wood-said-in-his-latest-greed-amp-fear-report/market-outlook/slideshow/136676067.cms"
+      "url": "https://www.newsbtc.com/bitcoin-news/bitcoin-whales-below-50000/"
     },
     {
-      "title": "Gold prices on course to log worst year since 2013 as prices crash 15%. What should bullion investors do in 2027?",
+      "title": "India, Canada conclude trade deal talks, Ottawa to cut tariffs on 98% lines",
       "tag": "金",
       "ago": "1日前",
-      "url": "https://m.economictimes.com/markets/commodities/news/gold-prices-on-course-to-log-worst-year-since-2013-as-prices-crash-15-what-should-bullion-investors-do-in-2027/articleshow/136673616.cms"
+      "url": "https://www.business-standard.com/economy/news/india-canada-conclude-cepa-trade-deal-negotiations-tariffs-investment-126121300097_1.html"
     },
     {
-      "title": "Gold ends week lower as Fed signals more rate hikes",
+      "title": "‘I don’t trust U.S. fiat currency’ — Outgoing Texas comptroller buys $500 million in gold bars as insurance against dollar debasement",
+      "tag": "金",
+      "ago": "1日前",
+      "url": "https://fortune.com/2026/12/12/texas-gold-dollar-debasement-us-fiat-currency-debt-deficits-dedollarization/"
+    },
+    {
+      "title": "Gold trading strategy: Reddit user claims ₹88,000 profit by timing Fed-led fall and US inflation data",
       "tag": "経済",
       "ago": "1日前",
-      "url": "https://www.hurriyetdailynews.com/gold-ends-week-lower-as-fed-signals-more-rate-hikes-230466"
+      "url": "https://www.livemint.com/money/personal-finance/gold-trading-strategy-reddit-user-claims-88-000-profit-by-timing-fed-led-fall-and-us-inflation-data-in-2026-11797151636068.html"
+    },
+    {
+      "title": "Fed Raises Rates 25bp to 4.00%-4.25%, Signals More Hikes in 2027",
+      "tag": "経済",
+      "ago": "1日前",
+      "url": "https://www.valuewalk.com/fed-raises-rates-25bp-december-2026/"
     }
   ],
   "summary": "毎朝自動更新中。価格データはyfinance・CoinGeckoより取得。",
@@ -128,7 +142,6 @@
     },
     "gold": {
       "dates": [
-        "11/2",
         "11/3",
         "11/4",
         "11/5",
@@ -156,10 +169,10 @@
         "12/8",
         "12/9",
         "12/10",
-        "12/11"
+        "12/11",
+        "12/14"
       ],
       "values": [
-        3969.6,
         3940.4,
         4073.0,
         4113.5,
@@ -187,7 +200,8 @@
         3797.1,
         3801.8,
         3745.8,
-        3743.7
+        3743.7,
+        3715.3
       ]
     },
     "usdjpy": {
