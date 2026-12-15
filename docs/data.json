@@ -1,146 +1,88 @@
 {
-  "updated_at": "2026-12-14 09:13 UTC",
+  "updated_at": "2026-12-15 15:09 UTC",
   "prices": {
     "sp500": {
-      "price": 7066.17,
-      "change_pct": 0.28
+      "price": 6980.5,
+      "change_pct": -0.06
     },
     "nasdaq": {
-      "price": 23587.96,
-      "change_pct": 1.09
+      "price": 23406.89,
+      "change_pct": 0.42
+    },
+    "gold": {
+      "price": 3716.1,
+      "change_pct": 0.72
+    },
+    "usdjpy": {
+      "price": 161.96,
+      "change_pct": 0.34
     },
     "vix": {
-      "price": 22.93,
-      "change_pct": -1.38
+      "price": 24.15,
+      "change_pct": -1.87
     },
     "usbond": {
-      "price": 4.88,
-      "change_pct": -1.01
+      "price": 4.87,
+      "change_pct": 0.21
     },
     "btc": {
-      "price": 46916.0,
-      "change_pct": -1.41
+      "price": 44929.0,
+      "change_pct": -1.68
     }
   },
   "news": [
     {
-      "title": "Wall St week ahead: Investors look to tech earnings after bruising week",
+      "title": "Suze Orman Says the S&P 500 Needs to Reclaim 7,400 Before the Market Can Turn Around",
       "tag": "株式",
       "ago": "1日前",
-      "url": "https://www.business-standard.com/markets/news/wall-st-week-ahead-investors-look-to-tech-earnings-after-bruising-week-126121300190_1.html"
+      "url": "https://biztoc.com/x/26d032b9792e6131"
     },
     {
-      "title": "Can Sensex, Nifty close 2026 on a strong note? 4 big factors that can steer D-Street this week",
+      "title": "Stock market today: Dow, S&P 500, Nasdaq waver with Oracle earnings, AI trade in focus - Yahoo Finance",
       "tag": "株式",
       "ago": "1日前",
-      "url": "https://m.economictimes.com/markets/stocks/news/can-sensex-nifty-close-2026-on-a-strong-note-4-big-factors-that-can-steer-d-street-this-week/articleshow/136693793.cms"
+      "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMiywFBVV95cUxPNzZOd2Zad25mazBGeUJyUUVHYkR0WEFyRy02b2JpT3pCb0piZmh3bWFaNjRZTmFQX0dQQ0RSSzJfS0F3MFM0VVJSamdENmVQZGlGQ0doRmgydEh6d05wUm9kWl80S1NrVGFQMzBuOEZVV3lsRFRIcUM2RjJULVpVelIxeWNUaE5nbFU0ZF9BNjc5MFYxMmN6ZUJnN1pBc0p0eHJfM3dUaC1uZEtIOXJhalE4Wk43djNJcVNGeUhhN0d3MmtTNTVJVEZpdw?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jAFGsmaFDQ0Dz2P0kuZtgUB4H3IWXua2FbukzX94INJRqAI14EmRot8ZC5EIWzP-pyW4SG8XTjWQl44L28wRXqPPTE-Ca3c"
     },
     {
-      "title": "SIP in 2026: Equity, gold, silver and crypto compared – Which asset delivered the highest returns over one year?",
+      "title": "Nearly 6% of Kaspa’s circulating supply moved into a single recovery wallet after Ledger’s security warning",
       "tag": "BTC",
       "ago": "1日前",
-      "url": "https://www.livemint.com/money/personal-finance/sip-in-2026-equity-gold-silver-and-crypto-compared-which-asset-delivered-the-highest-returns-over-one-year-11797145295100.html"
+      "url": "https://cryptoslate.com/nearly-6-of-kaspas-circulating-supply-moved-into-a-single-recovery-wallet-after-ledgers-security-warning/"
     },
     {
-      "title": "Bitcoin Whales Stay Active Below $50,000, but Are They Buying?",
+      "title": "Should you add gold to your portfolio in 2027?",
       "tag": "BTC",
       "ago": "1日前",
-      "url": "https://www.newsbtc.com/bitcoin-news/bitcoin-whales-below-50000/"
+      "url": "https://www.cnbc.com/2026/12/14/should-you-invest-in-gold-in-2027.html"
     },
     {
-      "title": "India, Canada conclude trade deal talks, Ottawa to cut tariffs on 98% lines",
+      "title": "Stack Overflow’s boss insists it isn’t dying",
       "tag": "金",
       "ago": "1日前",
-      "url": "https://www.business-standard.com/economy/news/india-canada-conclude-cepa-trade-deal-negotiations-tariffs-investment-126121300097_1.html"
+      "url": "https://www.theverge.com/podcast/1049447/stack-overflow-ceo-prashanth-chandrasekar-ai-coding-agents-claude-code-codex"
     },
     {
-      "title": "‘I don’t trust U.S. fiat currency’ — Outgoing Texas comptroller buys $500 million in gold bars as insurance against dollar debasement",
+      "title": "‘Cuba is Next’: The Blacked Out and Hungry Island in Free Fall",
       "tag": "金",
       "ago": "1日前",
-      "url": "https://fortune.com/2026/12/12/texas-gold-dollar-debasement-us-fiat-currency-debt-deficits-dedollarization/"
+      "url": "https://www.rollingstone.com/politics/politics-features/cuba-free-fall-trump-1235673577/"
     },
     {
-      "title": "Gold trading strategy: Reddit user claims ₹88,000 profit by timing Fed-led fall and US inflation data",
+      "title": "Mortgage Rates Today, Monday, December 14: Still Around 7%",
       "tag": "経済",
       "ago": "1日前",
-      "url": "https://www.livemint.com/money/personal-finance/gold-trading-strategy-reddit-user-claims-88-000-profit-by-timing-fed-led-fall-and-us-inflation-data-in-2026-11797151636068.html"
+      "url": "https://www.nerdwallet.com/mortgages/news/mortgage-rates-today-monday-december-14-2026"
     },
     {
-      "title": "Fed Raises Rates 25bp to 4.00%-4.25%, Signals More Hikes in 2027",
+      "title": "Trump-created panel says no active criminal probe of Lisa Cook",
       "tag": "経済",
       "ago": "1日前",
-      "url": "https://www.valuewalk.com/fed-raises-rates-25bp-december-2026/"
+      "url": "https://www.cbsnews.com/news/lisa-cook-trump-created-committee-no-active-criminal-investigation-federal-reserve/"
     }
   ],
   "summary": "毎朝自動更新中。価格データはyfinance・CoinGeckoより取得。",
   "history": {
     "sp500": {
-      "dates": [
-        "10/30",
-        "11/2",
-        "11/3",
-        "11/4",
-        "11/5",
-        "11/6",
-        "11/9",
-        "11/10",
-        "11/11",
-        "11/12",
-        "11/13",
-        "11/16",
-        "11/17",
-        "11/18",
-        "11/19",
-        "11/20",
-        "11/23",
-        "11/24",
-        "11/25",
-        "11/27",
-        "11/30",
-        "12/1",
-        "12/2",
-        "12/3",
-        "12/4",
-        "12/7",
-        "12/8",
-        "12/9",
-        "12/10",
-        "12/11"
-      ],
-      "values": [
-        7580.07,
-        7541.4,
-        7568.92,
-        7688.62,
-        7353.73,
-        7376.86,
-        7549.94,
-        7520.93,
-        7619.38,
-        7592.4,
-        7561.67,
-        7416.59,
-        7340.53,
-        7323.63,
-        7175.83,
-        6910.39,
-        7237.17,
-        7201.09,
-        7182.78,
-        7297.49,
-        7344.73,
-        7404.2,
-        7401.26,
-        7405.98,
-        7297.07,
-        7222.54,
-        7257.08,
-        7258.07,
-        7046.57,
-        7066.17
-      ]
-    },
-    "gold": {
       "dates": [
         "11/3",
         "11/4",
@@ -170,10 +112,75 @@
         "12/9",
         "12/10",
         "12/11",
-        "12/14"
+        "12/14",
+        "12/15"
       ],
       "values": [
-        3940.4,
+        7568.92,
+        7688.62,
+        7353.73,
+        7376.86,
+        7549.94,
+        7520.93,
+        7619.38,
+        7592.4,
+        7561.67,
+        7416.59,
+        7340.53,
+        7323.63,
+        7175.83,
+        6910.39,
+        7237.17,
+        7201.09,
+        7182.78,
+        7297.49,
+        7344.73,
+        7404.2,
+        7401.26,
+        7405.98,
+        7297.07,
+        7222.54,
+        7257.08,
+        7258.07,
+        7046.57,
+        7066.17,
+        6984.58,
+        6979.41
+      ]
+    },
+    "gold": {
+      "dates": [
+        "11/4",
+        "11/5",
+        "11/6",
+        "11/9",
+        "11/10",
+        "11/11",
+        "11/12",
+        "11/13",
+        "11/16",
+        "11/17",
+        "11/18",
+        "11/19",
+        "11/20",
+        "11/23",
+        "11/24",
+        "11/25",
+        "11/27",
+        "11/30",
+        "12/1",
+        "12/2",
+        "12/3",
+        "12/4",
+        "12/7",
+        "12/8",
+        "12/9",
+        "12/10",
+        "12/11",
+        "12/14",
+        "12/15"
+      ],
+      "values": [
         4073.0,
         4113.5,
         4074.9,
@@ -201,13 +208,12 @@
         3801.8,
         3745.8,
         3743.7,
-        3715.3
+        3689.6,
+        3715.9
       ]
     },
     "usdjpy": {
       "dates": [
-        "11/2",
-        "11/3",
         "11/4",
         "11/5",
         "11/6",
@@ -235,11 +241,11 @@
         "12/8",
         "12/9",
         "12/10",
-        "12/11"
+        "12/11",
+        "12/14",
+        "12/15"
       ],
       "values": [
-        157.68,
-        157.91,
         158.47,
         158.36,
         157.5,
@@ -267,13 +273,13 @@
         160.33,
         160.73,
         161.09,
-        161.56
+        161.56,
+        161.41,
+        161.96
       ]
     },
     "nasdaq": {
       "dates": [
-        "10/30",
-        "11/2",
         "11/3",
         "11/4",
         "11/5",
@@ -301,11 +307,11 @@
         "12/8",
         "12/9",
         "12/10",
-        "12/11"
+        "12/11",
+        "12/14",
+        "12/15"
       ],
       "values": [
-        25437.0,
-        25164.31,
         25372.01,
         25736.51,
         24315.0,
@@ -333,7 +339,9 @@
         24026.11,
         24063.38,
         23334.34,
-        23587.96
+        23587.96,
+        23308.75,
+        23406.89
       ]
     }
   }
