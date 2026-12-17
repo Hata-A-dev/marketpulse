@@ -1,81 +1,89 @@
 {
-  "updated_at": "2026-12-17 01:38 UTC",
+  "updated_at": "2026-12-17 23:58 UTC",
   "prices": {
     "sp500": {
-      "price": 6974.08,
-      "change_pct": 1.17
+      "price": 7196.6,
+      "change_pct": 3.19
     },
     "nasdaq": {
-      "price": 23448.5,
-      "change_pct": 1.48
+      "price": 24420.18,
+      "change_pct": 4.14
     },
     "gold": {
-      "price": 3683.9,
-      "change_pct": -1.45
+      "price": 3713.3,
+      "change_pct": 2.05
     },
     "usdjpy": {
-      "price": 162.06,
-      "change_pct": 0.17
+      "price": 161.49,
+      "change_pct": -0.19
     },
     "vix": {
-      "price": 23.77,
-      "change_pct": -6.42
+      "price": 20.38,
+      "change_pct": -14.26
     },
     "usbond": {
-      "price": 4.89,
-      "change_pct": 1.03
+      "price": 4.97,
+      "change_pct": 1.64
     },
-    "btc": {}
+    "btc": {
+      "price": 44723.0,
+      "change_pct": 1.67
+    }
   },
   "news": [
     {
-      "title": "Nikkei 225 Tumbles 1.5% As Dow Rout And Looming Bank Of Japan Rate Hike Rattle Tokyo Stocks For Second Day",
+      "title": "Stock market today: Live updates",
       "tag": "株式",
       "ago": "1日前",
-      "url": "https://www.ibtimes.com.au/nikkei-225-falls-wall-street-rate-fears-1880572"
+      "url": "https://www.cnbc.com/2026/12/16/stock-market-today-live-updates.html"
     },
     {
-      "title": "Tesla wins EU approval for self-driving software in 27 countries",
+      "title": "Stock Sinks As Market Gains: Here's Why",
       "tag": "株式",
       "ago": "1日前",
-      "url": "https://www.thehindubusinessline.com/news/world/tesla-wins-eu-approval-for-self-driving-software-in-27-countries/article71820042.ece"
+      "url": "https://biztoc.com/x/49eaf752b9e50c0e"
     },
     {
-      "title": "Laos Mobile Operator Charged With Supplying Internet to Myanmar Scam Compound",
+      "title": "Is This Bitcoin’s Worst Bear Market Since 2015?",
       "tag": "BTC",
       "ago": "1日前",
-      "url": "https://bitcoinfoundation.org/news/regulation/laos-mobile-operator-charged-with-supplying-internet-to-myanmar-scam-compound/"
+      "url": "https://biztoc.com/x/065fc0990462aa05"
     },
     {
-      "title": "Naira-backed stablecoin records N980bn transactions since launch",
+      "title": "Nigerian jailed eight years for $2.5m fraud in US",
       "tag": "BTC",
       "ago": "1日前",
-      "url": "https://punchng.com/naira-backed-stablecoin-records-n980bn-transactions-since-launch/"
+      "url": "https://punchng.com/nigerian-jailed-eight-years-for-2-5m-fraud-in-us/"
     },
     {
-      "title": "India-US Interim Trade Agreement to open global opportunities for Delhi's businesses, MSMEs and youth: Delhi CM Rekha Gupta",
+      "title": "Are retailers using your data to charge you more?",
       "tag": "金",
       "ago": "1日前",
-      "url": "https://timesofindia.indiatimes.com/city/delhi/india-us-interim-trade-agreement-to-open-global-opportunities-for-delhis-businesses-msmes-and-youth-delhi-cm-rekha-gupta/articleshow/136774610.cms"
+      "url": "https://www.foxnews.com/tech/retailers-using-your-data-charge-you-more"
     },
     {
-      "title": "Global Market Today: Asian stocks decline on Fed, AI trade concerns",
+      "title": "‘Certified in India’ should become global mark of trust: Sitharaman at CAs global meet in Vizag",
       "tag": "金",
       "ago": "1日前",
-      "url": "https://m.economictimes.com/markets/us-stocks/news/global-market-today-asian-stocks-decline-on-fed-ai-trade-concerns/articleshow/136774454.cms"
+      "url": "https://timesofindia.indiatimes.com/city/vijayawada/certified-in-india-should-become-global-mark-of-trust-sitharaman-at-cas-global-meet-in-vizag/articleshow/136797397.cms"
     },
     {
-      "title": "KOSPI Crashes Below 5,000 Again As Samsung Loses 1 Quadrillion Won Value Mark On Hot US Inflation, Fed Fears",
+      "title": "Jim Cramer explains why Wall Street needs some bad news — but not too much of it",
       "tag": "経済",
       "ago": "1日前",
-      "url": "https://www.ibtimes.com.au/south-korea-kospi-falls-below-5000-1880574"
+      "url": "https://www.cnbc.com/2026/12/16/cramer-why-wall-street-needs-some-bad-news-but-not-too-much-of-it.html"
+    },
+    {
+      "title": "Small businesses are angry. That should be ringing alarm bells for state and federal incumbents",
+      "tag": "経済",
+      "ago": "1日前",
+      "url": "https://www.crikey.com.au/2026/12/17/small-business-costs-jim-chalmers-myefo-inflation-card-surcharges-compliance/"
     }
   ],
   "summary": "毎朝自動更新中。価格データはyfinance・CoinGeckoより取得。",
   "history": {
     "sp500": {
       "dates": [
-        "11/4",
         "11/5",
         "11/6",
         "11/9",
@@ -104,10 +112,10 @@
         "12/11",
         "12/14",
         "12/15",
-        "12/16"
+        "12/16",
+        "12/17"
       ],
       "values": [
-        7688.62,
         7353.73,
         7376.86,
         7549.94,
@@ -136,12 +144,12 @@
         7066.17,
         6984.58,
         6893.46,
-        6974.08
+        6974.08,
+        7196.6
       ]
     },
     "gold": {
       "dates": [
-        "11/5",
         "11/6",
         "11/9",
         "11/10",
@@ -169,10 +177,10 @@
         "12/11",
         "12/14",
         "12/15",
-        "12/16"
+        "12/16",
+        "12/17"
       ],
       "values": [
-        4113.5,
         4074.9,
         4114.5,
         4030.2,
@@ -200,7 +208,8 @@
         3743.7,
         3689.6,
         3738.1,
-        3683.9
+        3638.8,
+        3713.3
       ]
     },
     "usdjpy": {
@@ -266,12 +275,11 @@
         161.41,
         161.76,
         161.79,
-        162.05
+        161.49
       ]
     },
     "nasdaq": {
       "dates": [
-        "11/4",
         "11/5",
         "11/6",
         "11/9",
@@ -300,10 +308,10 @@
         "12/11",
         "12/14",
         "12/15",
-        "12/16"
+        "12/16",
+        "12/17"
       ],
       "values": [
-        25736.51,
         24315.0,
         24579.43,
         25253.14,
@@ -332,7 +340,8 @@
         23587.96,
         23308.75,
         23106.43,
-        23448.5
+        23448.5,
+        24420.18
       ]
     }
   }
