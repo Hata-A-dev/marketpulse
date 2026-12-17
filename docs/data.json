@@ -1,82 +1,80 @@
 {
-  "updated_at": "2026-12-16 09:21 UTC",
+  "updated_at": "2026-12-17 01:38 UTC",
   "prices": {
     "sp500": {
-      "price": NaN,
-      "change_pct": NaN
+      "price": 6974.08,
+      "change_pct": 1.17
     },
     "nasdaq": {
-      "price": NaN,
-      "change_pct": NaN
+      "price": 23448.5,
+      "change_pct": 1.48
     },
     "gold": {
-      "price": 3680.8,
-      "change_pct": -1.53
+      "price": 3683.9,
+      "change_pct": -1.45
     },
     "usdjpy": {
-      "price": 162.07,
-      "change_pct": 0.19
+      "price": 162.06,
+      "change_pct": 0.17
     },
-    "btc": {
-      "price": 43573.0,
-      "change_pct": -1.49
-    }
+    "vix": {
+      "price": 23.77,
+      "change_pct": -6.42
+    },
+    "usbond": {
+      "price": 4.89,
+      "change_pct": 1.03
+    },
+    "btc": {}
   },
   "news": [
     {
-      "title": "Our (blue) boat has it all, a little Budget sweetener, memorial services, Karamanlis’s venom, an ‘N-N government’ and market plunge",
+      "title": "Nikkei 225 Tumbles 1.5% As Dow Rout And Looming Bank Of Japan Rate Hike Rattle Tokyo Stocks For Second Day",
       "tag": "株式",
       "ago": "1日前",
-      "url": "https://en.protothema.gr/2026/12/15/our-blue-boat-has-it-all-a-little-budget-sweetener-memorial-services-karamanliss-venom-an-n-n-government-and-market-plunge/"
+      "url": "https://www.ibtimes.com.au/nikkei-225-falls-wall-street-rate-fears-1880572"
     },
     {
-      "title": "Jefferies cuts 2027 S&P 500 target as market risks mount - Reuters",
+      "title": "Tesla wins EU approval for self-driving software in 27 countries",
       "tag": "株式",
       "ago": "1日前",
-      "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMingFBVV95cUxPaFZWSGZtNk92bkZrQ1B2Ujk2aUxCT0d5S3VLZGJwU1MtVk5SaHFmdUFNVV9wdVpLOWNqSDNGQWhBOXk4c053WGJJYm9YZXdfWWFoMjVxdEdjVnJWa2tYNUd5dDFRMkNmSVJZSkVRRlFIdDlmMWVzVWo2bERkN1Z3MG9CQUdfbVpoc2xYR05fMUYyekdkSjZvTDhoakpnUQ?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AXlot9wmZ2clbwH9-BzE3U75aU5rvMV9FjvIao9kC6RUinjIO7dNl1JElDUWk7MuBFBIZQFjEz5zQ13InCQZeFeSZ1mt8HKWIrRh"
+      "url": "https://www.thehindubusinessline.com/news/world/tesla-wins-eu-approval-for-self-driving-software-in-27-countries/article71820042.ece"
     },
     {
-      "title": "Crypto ATM Scams Crackdown Leaves Australia With 3 of Its 10 Operators",
+      "title": "Laos Mobile Operator Charged With Supplying Internet to Myanmar Scam Compound",
       "tag": "BTC",
       "ago": "1日前",
-      "url": "https://www.dcforecasts.com/bitcoin-news/crypto-atm-scams-australia-austrac-cryptolink/"
+      "url": "https://bitcoinfoundation.org/news/regulation/laos-mobile-operator-charged-with-supplying-internet-to-myanmar-scam-compound/"
     },
     {
-      "title": "US Bank Regulator Opens Stablecoin Application Window as GENIUS Act Deadline Looms",
+      "title": "Naira-backed stablecoin records N980bn transactions since launch",
       "tag": "BTC",
       "ago": "1日前",
-      "url": "https://dailyhodl.com/2026/12/15/us-bank-regulator-opens-stablecoin-application-window-as-genius-act-deadline-looms/"
+      "url": "https://punchng.com/naira-backed-stablecoin-records-n980bn-transactions-since-launch/"
     },
     {
-      "title": "Aussie dollar slides as market signals back NAB’s call for four rate cuts",
+      "title": "India-US Interim Trade Agreement to open global opportunities for Delhi's businesses, MSMEs and youth: Delhi CM Rekha Gupta",
       "tag": "金",
       "ago": "1日前",
-      "url": "https://thenightly.com.au/business/aussie-dollar-slides-as-market-signals-back-nabs-call-for-four-rate-cuts-c-23299773"
+      "url": "https://timesofindia.indiatimes.com/city/delhi/india-us-interim-trade-agreement-to-open-global-opportunities-for-delhis-businesses-msmes-and-youth-delhi-cm-rekha-gupta/articleshow/136774610.cms"
     },
     {
-      "title": "Gautam Buddha nagar leads as UP’s exports scale a historic new high",
+      "title": "Global Market Today: Asian stocks decline on Fed, AI trade concerns",
       "tag": "金",
       "ago": "1日前",
-      "url": "https://timesofindia.indiatimes.com/city/lucknow/gautam-buddha-nagar-leads-as-ups-exports-scale-a-historic-new-high/articleshow/136749749.cms"
+      "url": "https://m.economictimes.com/markets/us-stocks/news/global-market-today-asian-stocks-decline-on-fed-ai-trade-concerns/articleshow/136774454.cms"
     },
     {
-      "title": "The next generation of crypto speculators may no longer need altcoins",
+      "title": "KOSPI Crashes Below 5,000 Again As Samsung Loses 1 Quadrillion Won Value Mark On Hot US Inflation, Fed Fears",
       "tag": "経済",
       "ago": "1日前",
-      "url": "https://cryptoslate.com/the-next-generation-of-crypto-speculators-may-no-longer-need-altcoins/"
-    },
-    {
-      "title": "Rupiah slips as markets anticipate hawkish Fed policy",
-      "tag": "経済",
-      "ago": "1日前",
-      "url": "https://en.antaranews.com/news/450089/rupiah-slips-as-markets-anticipate-hawkish-fed-policy"
+      "url": "https://www.ibtimes.com.au/south-korea-kospi-falls-below-5000-1880574"
     }
   ],
   "summary": "毎朝自動更新中。価格データはyfinance・CoinGeckoより取得。",
   "history": {
     "sp500": {
       "dates": [
-        "11/3",
         "11/4",
         "11/5",
         "11/6",
@@ -105,10 +103,10 @@
         "12/10",
         "12/11",
         "12/14",
-        "12/15"
+        "12/15",
+        "12/16"
       ],
       "values": [
-        7568.92,
         7688.62,
         7353.73,
         7376.86,
@@ -137,7 +135,8 @@
         7046.57,
         7066.17,
         6984.58,
-        NaN
+        6893.46,
+        6974.08
       ]
     },
     "gold": {
@@ -201,12 +200,11 @@
         3743.7,
         3689.6,
         3738.1,
-        3680.8
+        3683.9
       ]
     },
     "usdjpy": {
       "dates": [
-        "11/5",
         "11/6",
         "11/9",
         "11/10",
@@ -235,10 +233,10 @@
         "12/11",
         "12/14",
         "12/15",
-        "12/16"
+        "12/16",
+        "12/17"
       ],
       "values": [
-        158.36,
         157.5,
         158.29,
         157.98,
@@ -267,12 +265,12 @@
         161.56,
         161.41,
         161.76,
-        162.07
+        161.79,
+        162.05
       ]
     },
     "nasdaq": {
       "dates": [
-        "11/3",
         "11/4",
         "11/5",
         "11/6",
@@ -301,10 +299,10 @@
         "12/10",
         "12/11",
         "12/14",
-        "12/15"
+        "12/15",
+        "12/16"
       ],
       "values": [
-        25372.01,
         25736.51,
         24315.0,
         24579.43,
@@ -333,7 +331,8 @@
         23334.34,
         23587.96,
         23308.75,
-        NaN
+        23106.43,
+        23448.5
       ]
     }
   }
