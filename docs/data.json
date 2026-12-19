@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18 23:58 UTC",
+  "updated_at": "2026-12-19 23:37 UTC",
   "prices": {
     "sp500": {
       "price": 7301.33,
@@ -10,12 +10,12 @@
       "change_pct": 1.92
     },
     "gold": {
-      "price": 3675.1,
-      "change_pct": -1.59
+      "price": 3677.9,
+      "change_pct": -1.52
     },
     "usdjpy": {
-      "price": 161.78,
-      "change_pct": -0.22
+      "price": 161.5,
+      "change_pct": -0.39
     },
     "vix": {
       "price": 17.39,
@@ -26,58 +26,52 @@
       "change_pct": 0.2
     },
     "btc": {
-      "price": 45724.0,
-      "change_pct": 2.12
+      "price": 47076.0,
+      "change_pct": 3.0
     }
   },
   "news": [
     {
-      "title": "Stock market today: Live updates",
+      "title": "US stocks close higher for third day but Micron weighs on chip rally",
       "tag": "株式",
       "ago": "1日前",
-      "url": "https://www.cnbc.com/2026/12/17/stock-market-today-live-updates.html"
+      "url": "https://www.channelnewsasia.com/business/us-stocks-close-higher-third-day-micron-weighs-chip-rally-6724531"
     },
     {
-      "title": "Dow soars 1,000 points as investors rush back to AI, tech trade following Lutnick’s defense of Jensen Huang",
+      "title": "Anthropic jumps 12%, closes above $2 trillion for first time",
       "tag": "株式",
       "ago": "1日前",
-      "url": "https://nypost.com/2026/12/17/business/dow-soars-1000-points-as-investors-rush-back-to-ai-tech-trade-following-lutnicks-defense-of-jensen-huang/"
+      "url": "https://nypost.com/2026/12/18/business/anthropic-jumps-12-closes-above-2-trillion-for-first-time/"
     },
     {
-      "title": "Russia, Brazil move to close gaps in crypto regulation",
+      "title": "Texas adopts new power grid fees for Bitcoin miners, AI data centers",
       "tag": "BTC",
       "ago": "1日前",
-      "url": "https://cointelegraph.com/news/russia-brazil-move-close-gaps-crypto-regulation"
+      "url": "https://cointelegraph.com/news/texas-adopts-new-power-grid-fees-bitcoin-miners-ai-data-centers"
     },
     {
-      "title": "Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
+      "title": "Citigroup Expects Crypto ETFs to See Zero Net Inflows in 2027",
       "tag": "BTC",
       "ago": "1日前",
-      "url": "https://cointelegraph.com/news/bitcoin-reclaims-45k-tech-stocks-rally-ecb-raises-rates"
+      "url": "https://www.pymnts.com/cryptocurrency/2026/citigroup-expects-crypto-etfs-to-see-zero-net-inflows-in-2027/"
     },
     {
-      "title": "Sukhu hikes turmeric MSP, kicks off Kangra infra push",
+      "title": "Clock towers, charkhas, ghats: Noida’s new landmarks, beyond highrises",
       "tag": "金",
       "ago": "1日前",
-      "url": "https://timesofindia.indiatimes.com/city/chandigarh/sukhu-hikes-turmeric-msp-kicks-off-kangra-infra-push/articleshow/136832054.cms"
+      "url": "https://timesofindia.indiatimes.com/city/noida/clock-towers-charkhas-ghats-noidas-new-landmarks-beyond-highrises/articleshow/136861887.cms"
     },
     {
-      "title": "Revanth invites Maryland companies to invest in Telangana",
+      "title": "Thrift Stores Are Drowning in Fast Fashion",
       "tag": "金",
       "ago": "1日前",
-      "url": "https://timesofindia.indiatimes.com/city/hyderabad/revanth-invites-maryland-companies-to-invest-in-telangana/articleshow/136831664.cms"
+      "url": "https://www.theatlantic.com/health/2026/12/thrift-stores-fast-fashion/689825/?utm_source=feed"
     },
     {
-      "title": "Jim Cramer says Wall Street’s worst fears didn’t materialize — and stocks soared",
+      "title": "US stocks rise as Micron weighs on chip rally",
       "tag": "経済",
       "ago": "1日前",
-      "url": "https://www.cnbc.com/2026/12/17/cramer-wall-streets-worst-fears-didnt-appear-and-stocks-soared.html"
-    },
-    {
-      "title": "As Fed raises interest rates, Trump says he's 'disappointed' in Chairman Warsh",
-      "tag": "経済",
-      "ago": "1日前",
-      "url": "https://finance.yahoo.com/economy/policy/article/trump-is-disappointed-in-fed-chairman-warsh-so-far-210009721.html"
+      "url": "https://www.straitstimes.com/business/companies-markets/stocks-close-higher-for-third-day-but-micron-weighs-on-chip-rally"
     }
   ],
   "summary": "毎朝自動更新中。価格データはyfinance・CoinGeckoより取得。",
@@ -209,7 +203,7 @@
         3738.1,
         3638.8,
         3734.6,
-        3675.1
+        3677.9
       ]
     },
     "usdjpy": {
@@ -275,7 +269,7 @@
         161.76,
         161.79,
         162.14,
-        161.78
+        161.5
       ]
     },
     "nasdaq": {
