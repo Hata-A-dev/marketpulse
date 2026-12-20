@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19 23:37 UTC",
+  "updated_at": "2026-12-20 23:59 UTC",
   "prices": {
     "sp500": {
       "price": 7301.33,
@@ -10,12 +10,12 @@
       "change_pct": 1.92
     },
     "gold": {
-      "price": 3677.9,
-      "change_pct": -1.52
+      "price": 3689.4,
+      "change_pct": 0.31
     },
     "usdjpy": {
-      "price": 161.5,
-      "change_pct": -0.39
+      "price": 161.71,
+      "change_pct": 0.13
     },
     "vix": {
       "price": 17.39,
@@ -26,52 +26,58 @@
       "change_pct": 0.2
     },
     "btc": {
-      "price": 47076.0,
-      "change_pct": 3.0
+      "price": 46396.0,
+      "change_pct": -1.38
     }
   },
   "news": [
     {
-      "title": "US stocks close higher for third day but Micron weighs on chip rally",
+      "title": "Warren Buffett Said in 1999 That the Stock Market Was Unlikely to Repeat Its Previous 17 Years. History Says He Was Right",
       "tag": "株式",
       "ago": "1日前",
-      "url": "https://www.channelnewsasia.com/business/us-stocks-close-higher-third-day-micron-weighs-chip-rally-6724531"
+      "url": "https://biztoc.com/x/853b484f39befe5d"
     },
     {
-      "title": "Anthropic jumps 12%, closes above $2 trillion for first time",
+      "title": "The S&P 500 and Dow Just Had a Surprise Holiday Correction. Here Are 3 Blue Chip Stocks Built for Times Like These",
       "tag": "株式",
       "ago": "1日前",
-      "url": "https://nypost.com/2026/12/18/business/anthropic-jumps-12-closes-above-2-trillion-for-first-time/"
+      "url": "https://biztoc.com/x/4dfa1ac24260d075"
     },
     {
-      "title": "Texas adopts new power grid fees for Bitcoin miners, AI data centers",
+      "title": "Bitcoin and XRP Have Fallen About 50% in a Year. How Has This Cryptocurrency Nearly Tripled?",
       "tag": "BTC",
       "ago": "1日前",
-      "url": "https://cointelegraph.com/news/texas-adopts-new-power-grid-fees-bitcoin-miners-ai-data-centers"
+      "url": "https://biztoc.com/x/6b80d6eedd3f72c1"
     },
     {
-      "title": "Citigroup Expects Crypto ETFs to See Zero Net Inflows in 2027",
+      "title": "Crypto founder and market expert reveals “Quantum-resistant Bitcoin is coming.”",
       "tag": "BTC",
       "ago": "1日前",
-      "url": "https://www.pymnts.com/cryptocurrency/2026/citigroup-expects-crypto-etfs-to-see-zero-net-inflows-in-2027/"
+      "url": "https://zycrypto.com/quantum-resistant-bitcoin-coming-ki-young-ju-cryptoquant/"
     },
     {
-      "title": "Clock towers, charkhas, ghats: Noida’s new landmarks, beyond highrises",
+      "title": "Pick of BL commodities - December 20, 2026",
       "tag": "金",
       "ago": "1日前",
-      "url": "https://timesofindia.indiatimes.com/city/noida/clock-towers-charkhas-ghats-noidas-new-landmarks-beyond-highrises/articleshow/136861887.cms"
+      "url": "https://www.thehindubusinessline.com/newsletter/pick-of-bl-commodities/pick-of-bl-commodities-december-20-2026/article71835009.ece"
     },
     {
-      "title": "Thrift Stores Are Drowning in Fast Fashion",
+      "title": "The Economy at the End of the World: Michael Hudson and Ryan Perkins",
       "tag": "金",
       "ago": "1日前",
-      "url": "https://www.theatlantic.com/health/2026/12/thrift-stores-fast-fashion/689825/?utm_source=feed"
+      "url": "https://www.nakedcapitalism.com/2026/12/the-economy-at-the-end-of-the-world-michael-hudson-and-ryan-perkins.html"
     },
     {
-      "title": "US stocks rise as Micron weighs on chip rally",
+      "title": "Trump Suggests He Wants to Try Again to Fire Fed’s Cook",
       "tag": "経済",
       "ago": "1日前",
-      "url": "https://www.straitstimes.com/business/companies-markets/stocks-close-higher-for-third-day-but-micron-weighs-on-chip-rally"
+      "url": "https://politicalwire.com/2026/12/19/trump-suggests-he-wants-to-try-again-to-fire-feds-cook/"
+    },
+    {
+      "title": "Goldman Sachs Cuts 2027 US Growth Forecast to 2% Amid AI Investment Concerns and Higher Interest Rates",
+      "tag": "経済",
+      "ago": "1日前",
+      "url": "https://biztoc.com/x/2ee3a437045170cf"
     }
   ],
   "summary": "毎朝自動更新中。価格データはyfinance・CoinGeckoより取得。",
@@ -172,7 +178,8 @@
         "12/15",
         "12/16",
         "12/17",
-        "12/18"
+        "12/18",
+        "12/20"
       ],
       "values": [
         4114.5,
@@ -203,7 +210,8 @@
         3738.1,
         3638.8,
         3734.6,
-        3677.9
+        3677.9,
+        3689.4
       ]
     },
     "usdjpy": {
