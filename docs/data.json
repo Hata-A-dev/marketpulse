@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 00:55 UTC",
+  "updated_at": "2026-12-26 00:42 UTC",
   "prices": {
     "sp500": {
       "price": 7430.93,
@@ -13,14 +13,6 @@
       "price": 3646.7,
       "change_pct": 0.78
     },
-    "usdjpy": {
-      "price": 161.94,
-      "change_pct": 0.08
-    },
-    "vix": {
-      "price": 14.82,
-      "change_pct": -5.48
-    },
     "usbond": {
       "price": 5.03,
       "change_pct": 0.0
@@ -29,46 +21,52 @@
   },
   "news": [
     {
-      "title": "Global Market Today: Asian stocks gain on tech rebound, trade truce",
+      "title": "Outpaced the Stock Market Today",
       "tag": "株式",
       "ago": "1日前",
-      "url": "https://m.economictimes.com/markets/us-stocks/news/global-market-today-asian-stocks-gain-on-tech-rebound-trade-truce/articleshow/137000012.cms"
+      "url": "https://biztoc.com/x/de24e076da27829e"
     },
     {
-      "title": "US Stock Market today: Wall Street indexes S&P 500, Dow Jones, Nasdaq to enjoy early 'Santa Claus rally' on Christmas eve?",
+      "title": "Laps the Stock Market: Here's Why",
       "tag": "株式",
       "ago": "1日前",
-      "url": "https://m.economictimes.com/world/business/us-stock-market-today-wall-street-indexes-sp-500-dow-jones-nasdaq-to-enjoy-early-santa-claus-rally-on-christmas-eve/articleshow/136998691.cms"
+      "url": "https://biztoc.com/x/113a4977261bbc00"
     },
     {
-      "title": "The Year in Bitcoin 2026: War and Cryptography Threats Scare Investors",
+      "title": "Prediction: What Would Bitcoin Be Worth if It Captured 25% of Gold’s Market Value?",
       "tag": "BTC",
       "ago": "1日前",
-      "url": "https://decrypt.co/385031/the-year-in-bitcoin-2026-war-and-cryptography-threats-scare-investors"
+      "url": "https://biztoc.com/x/2aa295a4e0d100a7"
     },
     {
-      "title": "Everyone Who Bought Bitcoin in the Last 3 Years Is Underwater",
+      "title": "Zcash Is Up 39% in 2026 While Bitcoin Is Down 46%. Why Has ZEC Outperformed BTC in 2026?",
       "tag": "BTC",
       "ago": "1日前",
-      "url": "https://zycrypto.com/bitcoin-bought-last-3-years-underwater-glassnode/"
+      "url": "https://biztoc.com/x/0b0faa1f469d8646"
     },
     {
-      "title": "AI valuations, volatility pose biggest risks for investors, say CIOs",
+      "title": "150-year-old clothing-optional hot springs resort closing after more than a century as mystery swirls around new owner’s plans",
       "tag": "金",
       "ago": "1日前",
-      "url": "https://www.business-standard.com/finance/news/ai-valuations-volatility-pose-biggest-risks-for-investors-say-cios-126121101193_1.html"
+      "url": "https://nypost.com/2026/12/24/us-news/150-year-old-clothing-optional-hot-springs-resort-closing-after-more-than-a-century-as-mystery-swirls-around-new-owners-plans/"
     },
     {
-      "title": "MFs among the most competitive and innovative in financial sector: CEOs",
+      "title": "Today’s News in a Nutshell",
       "tag": "金",
       "ago": "1日前",
-      "url": "https://www.business-standard.com/finance/news/mfs-among-the-most-competitive-and-innovative-in-financial-sector-ceos-126121300606_1.html"
+      "url": "https://english.khabarhub.com/2026/24/580847/"
     },
     {
-      "title": "A Lose-Lose Plan for Credit-Card Debt",
+      "title": "MAN urges 19–20% interest rate cut in 2027",
       "tag": "経済",
       "ago": "1日前",
-      "url": "https://www.theatlantic.com/newsletters/2026/12/a-lose-lose-plan-for-credit-card-debt/689966/?utm_source=feed"
+      "url": "https://punchng.com/man-urges-19-20-interest-rate-cut-in-2027/"
+    },
+    {
+      "title": "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains",
+      "tag": "経済",
+      "ago": "1日前",
+      "url": "https://www.channelnewsasia.com/business/wall-street-ends-higher-christmas-eve-trade-optimism-megacap-gains-6736541"
     }
   ],
   "summary": "毎朝自動更新中。価格データはyfinance・CoinGeckoより取得。",
@@ -205,6 +203,7 @@
     },
     "usdjpy": {
       "dates": [
+        "11/13",
         "11/16",
         "11/17",
         "11/18",
@@ -233,10 +232,10 @@
         "12/21",
         "12/22",
         "12/23",
-        "12/24",
-        "12/25"
+        "12/24"
       ],
       "values": [
+        159.88,
         159.78,
         159.52,
         159.5,
@@ -265,8 +264,7 @@
         161.69,
         161.69,
         161.61,
-        161.81,
-        161.94
+        161.81
       ]
     },
     "nasdaq": {
