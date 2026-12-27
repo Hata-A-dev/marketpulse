@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26 00:42 UTC",
+  "updated_at": "2026-12-27 00:12 UTC",
   "prices": {
     "sp500": {
       "price": 7430.93,
@@ -21,52 +21,52 @@
   },
   "news": [
     {
-      "title": "Outpaced the Stock Market Today",
+      "title": "Outgoing lefty Rep. Jasmine Crockett had a wildly successful year in the stock market",
       "tag": "株式",
       "ago": "1日前",
-      "url": "https://biztoc.com/x/de24e076da27829e"
+      "url": "https://nypost.com/2026/12/25/us-news/outgoing-lefty-rep-jasmine-crockett-had-a-wildly-successful-year-in-the-stock-market/"
     },
     {
-      "title": "Laps the Stock Market: Here's Why",
+      "title": "The Case for $10,000 Gold",
       "tag": "株式",
       "ago": "1日前",
-      "url": "https://biztoc.com/x/113a4977261bbc00"
+      "url": "https://dailyreckoning.com/post/the-case-for-10-000-gold-12-25-2026"
     },
     {
-      "title": "Prediction: What Would Bitcoin Be Worth if It Captured 25% of Gold’s Market Value?",
+      "title": "Crypto Santa rally more myth than trend, analyst says as BTC hits $50K",
       "tag": "BTC",
       "ago": "1日前",
-      "url": "https://biztoc.com/x/2aa295a4e0d100a7"
+      "url": "https://zycrypto.com/bitcoin-santa-rally-myth-analyst-btc-50k/"
     },
     {
-      "title": "Zcash Is Up 39% in 2026 While Bitcoin Is Down 46%. Why Has ZEC Outperformed BTC in 2026?",
+      "title": "Six Days Left: Can Bitcoin Still Hit Bernstein’s $125,000 Target?",
       "tag": "BTC",
       "ago": "1日前",
-      "url": "https://biztoc.com/x/0b0faa1f469d8646"
-    },
-    {
-      "title": "150-year-old clothing-optional hot springs resort closing after more than a century as mystery swirls around new owner’s plans",
-      "tag": "金",
-      "ago": "1日前",
-      "url": "https://nypost.com/2026/12/24/us-news/150-year-old-clothing-optional-hot-springs-resort-closing-after-more-than-a-century-as-mystery-swirls-around-new-owners-plans/"
+      "url": "https://zycrypto.com/bitcoin-far-from-bernstein-125000-target/"
     },
     {
       "title": "Today’s News in a Nutshell",
       "tag": "金",
       "ago": "1日前",
-      "url": "https://english.khabarhub.com/2026/24/580847/"
+      "url": "https://english.khabarhub.com/2026/25/580989/"
     },
     {
-      "title": "MAN urges 19–20% interest rate cut in 2027",
-      "tag": "経済",
+      "title": "Higher nominal GDP growth may give Centre, states fiscal room: RBI paper",
+      "tag": "金",
       "ago": "1日前",
-      "url": "https://punchng.com/man-urges-19-20-interest-rate-cut-in-2027/"
+      "url": "https://www.business-standard.com/economy/news/higher-nominal-gdp-growth-may-give-centre-states-fiscal-room-rbi-paper-126122500572_1.html"
     },
     {
-      "title": "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains",
+      "title": "Trump’s farm bill lets farmers borrow nearly twice as much, just as their debt heads for $607 billion",
       "tag": "経済",
       "ago": "1日前",
-      "url": "https://www.channelnewsasia.com/business/wall-street-ends-higher-christmas-eve-trade-optimism-megacap-gains-6736541"
+      "url": "https://fortune.com/2026/12/25/trump-farm-bill-loan-limits-farm-debt-beef-labels/"
+    },
+    {
+      "title": "Gold, silver forecast 2027: Government debt, not US Fed rate moves, could become bigger price driver for yellow metal",
+      "tag": "経済",
+      "ago": "1日前",
+      "url": "https://www.livemint.com/money/personal-finance/gold-silver-forecast-2027-government-debt-not-us-fed-rate-moves-could-become-bigger-price-driver-for-yellow-metal-11798182540134.html"
     }
   ],
   "summary": "毎朝自動更新中。価格データはyfinance・CoinGeckoより取得。",
