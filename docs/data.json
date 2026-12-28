@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27 00:12 UTC",
+  "updated_at": "2026-12-28 00:22 UTC",
   "prices": {
     "sp500": {
       "price": 7430.93,
@@ -10,8 +10,8 @@
       "change_pct": 0.63
     },
     "gold": {
-      "price": 3646.7,
-      "change_pct": 0.78
+      "price": 3632.7,
+      "change_pct": -0.38
     },
     "usbond": {
       "price": 5.03,
@@ -21,52 +21,52 @@
   },
   "news": [
     {
-      "title": "Outgoing lefty Rep. Jasmine Crockett had a wildly successful year in the stock market",
+      "title": "Thicko Rep. Jasmine Crockett Just Had an Extraordinarily Successful Year on the Stock Market",
       "tag": "株式",
       "ago": "1日前",
-      "url": "https://nypost.com/2026/12/25/us-news/outgoing-lefty-rep-jasmine-crockett-had-a-wildly-successful-year-in-the-stock-market/"
+      "url": "https://www.thegatewaypundit.com/2026/12/thicko-rep-jasmine-crockett-just-had-extraordinarily-successful/"
     },
     {
-      "title": "The Case for $10,000 Gold",
+      "title": "SpaceX Is Worth $2 Trillion but Isn't in the S&P 500. Here's What It Needs to Get In",
       "tag": "株式",
       "ago": "1日前",
-      "url": "https://dailyreckoning.com/post/the-case-for-10-000-gold-12-25-2026"
+      "url": "https://biztoc.com/x/477fc416625605f7"
     },
     {
-      "title": "Crypto Santa rally more myth than trend, analyst says as BTC hits $50K",
+      "title": "Blockworks co-founder predicts $85K Bitcoin, RWA lead on DEXs in 2027",
       "tag": "BTC",
       "ago": "1日前",
-      "url": "https://zycrypto.com/bitcoin-santa-rally-myth-analyst-btc-50k/"
+      "url": "https://zycrypto.com/bitcoin-85k-2027-yanowitz-tokenized-rwa-dex/"
     },
     {
-      "title": "Six Days Left: Can Bitcoin Still Hit Bernstein’s $125,000 Target?",
+      "title": "Bitcoin, Ethereum and XRP Whales Pour $1.25 Billion Into Crypto as US Cracks Down on 48 Ponzi-Linked Websites",
       "tag": "BTC",
       "ago": "1日前",
-      "url": "https://zycrypto.com/bitcoin-far-from-bernstein-125000-target/"
+      "url": "https://zycrypto.com/crypto-whales-buy-bitcoin-ethereum-xrp-ponzi-sites-seized/"
     },
     {
-      "title": "Today’s News in a Nutshell",
+      "title": "Stockman: Greenspan Lit The Fuse On America's Socialist Revival In 1987",
       "tag": "金",
       "ago": "1日前",
-      "url": "https://english.khabarhub.com/2026/25/580989/"
+      "url": "https://www.zerohedge.com/economics/stockman-greenspan-lit-fuse-americas-socialist-revival-1987"
     },
     {
-      "title": "Higher nominal GDP growth may give Centre, states fiscal room: RBI paper",
+      "title": "China’s Political and Economic Nightmare",
       "tag": "金",
       "ago": "1日前",
-      "url": "https://www.business-standard.com/economy/news/higher-nominal-gdp-growth-may-give-centre-states-fiscal-room-rbi-paper-126122500572_1.html"
+      "url": "https://dailyreckoning.com/post/chinas-political-and-economic-nightmare"
     },
     {
-      "title": "Trump’s farm bill lets farmers borrow nearly twice as much, just as their debt heads for $607 billion",
+      "title": "Unreliable power costing Nigeria billions – Emmanuel",
       "tag": "経済",
       "ago": "1日前",
-      "url": "https://fortune.com/2026/12/25/trump-farm-bill-loan-limits-farm-debt-beef-labels/"
+      "url": "https://punchng.com/unreliable-power-costing-nigeria-billions-emmanuel/"
     },
     {
-      "title": "Gold, silver forecast 2027: Government debt, not US Fed rate moves, could become bigger price driver for yellow metal",
+      "title": "American Healthcare REIT (AHR): What’s Behind Morgan Stanley’s Higher Target?",
       "tag": "経済",
       "ago": "1日前",
-      "url": "https://www.livemint.com/money/personal-finance/gold-silver-forecast-2027-government-debt-not-us-fed-rate-moves-could-become-bigger-price-driver-for-yellow-metal-11798182540134.html"
+      "url": "https://biztoc.com/x/0e158467d50ebfb7"
     }
   ],
   "summary": "毎朝自動更新中。価格データはyfinance・CoinGeckoより取得。",
@@ -139,7 +139,6 @@
     },
     "gold": {
       "dates": [
-        "11/13",
         "11/16",
         "11/17",
         "11/18",
@@ -167,10 +166,10 @@
         "12/21",
         "12/22",
         "12/23",
-        "12/24"
+        "12/24",
+        "12/27"
       ],
       "values": [
-        3886.3,
         3853.0,
         3864.2,
         3741.9,
@@ -198,12 +197,12 @@
         3635.9,
         3607.3,
         3618.6,
-        3646.7
+        3646.7,
+        3632.7
       ]
     },
     "usdjpy": {
       "dates": [
-        "11/13",
         "11/16",
         "11/17",
         "11/18",
@@ -232,10 +231,10 @@
         "12/21",
         "12/22",
         "12/23",
-        "12/24"
+        "12/24",
+        "12/28"
       ],
       "values": [
-        159.88,
         159.78,
         159.52,
         159.5,
@@ -264,7 +263,8 @@
         161.69,
         161.69,
         161.61,
-        161.81
+        161.81,
+        161.9
       ]
     },
     "nasdaq": {
