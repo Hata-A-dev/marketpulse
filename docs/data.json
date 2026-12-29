@@ -1,79 +1,78 @@
 {
-  "updated_at": "2026-12-28 00:22 UTC",
+  "updated_at": "2026-12-29 03:18 UTC",
   "prices": {
     "sp500": {
-      "price": 7430.93,
-      "change_pct": 0.71
+      "price": 7418.97,
+      "change_pct": -0.16
     },
     "nasdaq": {
-      "price": 25187.15,
-      "change_pct": 0.63
-    },
-    "gold": {
-      "price": 3632.7,
+      "price": 25090.63,
       "change_pct": -0.38
     },
+    "usdjpy": {
+      "price": 162.72,
+      "change_pct": 0.5
+    },
     "usbond": {
-      "price": 5.03,
-      "change_pct": 0.0
+      "price": 5.04,
+      "change_pct": 0.2
     },
     "btc": {}
   },
   "news": [
     {
-      "title": "Thicko Rep. Jasmine Crockett Just Had an Extraordinarily Successful Year on the Stock Market",
+      "title": "Stocks to watch: Infosys, Dr Reddy's, Olectra Green, IREDA, Tata Power",
       "tag": "株式",
       "ago": "1日前",
-      "url": "https://www.thegatewaypundit.com/2026/12/thicko-rep-jasmine-crockett-just-had-extraordinarily-successful/"
+      "url": "https://www.business-standard.com/markets/news/stocks-to-watch-december-28-infosys-dr-reddy-s-olectra-green-ireda-tata-power-126122800085_1.html"
     },
     {
-      "title": "SpaceX Is Worth $2 Trillion but Isn't in the S&P 500. Here's What It Needs to Get In",
+      "title": "Stock Market LIVE: GIFT Nifty rises 100pts; Asia mkts fall as US puts curbs on chip exports to China",
       "tag": "株式",
       "ago": "1日前",
-      "url": "https://biztoc.com/x/477fc416625605f7"
+      "url": "https://www.business-standard.com/markets/news/stock-market-live-december-28-nse-bse-sensex-today-nifty50-gift-nifty-anjali-labtech-share-price-ipo-today-126122800070_1.html"
     },
     {
-      "title": "Blockworks co-founder predicts $85K Bitcoin, RWA lead on DEXs in 2027",
+      "title": "Coinbase’s Christmas exploit, Bitcoin’s Santa rally: Hodler’s Digest",
       "tag": "BTC",
       "ago": "1日前",
-      "url": "https://zycrypto.com/bitcoin-85k-2027-yanowitz-tokenized-rwa-dex/"
+      "url": "https://cointelegraph.com/magazine/coinbases-christmas-exploit-bitcoins-santa-rally-hodlers-digest"
     },
     {
-      "title": "Bitcoin, Ethereum and XRP Whales Pour $1.25 Billion Into Crypto as US Cracks Down on 48 Ponzi-Linked Websites",
+      "title": "What Would Happen to Bitcoin if the U.S. Entered a Recession?",
       "tag": "BTC",
       "ago": "1日前",
-      "url": "https://zycrypto.com/crypto-whales-buy-bitcoin-ethereum-xrp-ponzi-sites-seized/"
+      "url": "https://biztoc.com/x/c23ae5355796e5c1"
     },
     {
-      "title": "Stockman: Greenspan Lit The Fuse On America's Socialist Revival In 1987",
+      "title": "10 Mistakes At The Airport That Are Costing You Money",
       "tag": "金",
       "ago": "1日前",
-      "url": "https://www.zerohedge.com/economics/stockman-greenspan-lit-fuse-americas-socialist-revival-1987"
+      "url": "https://www.huffpost.com/entry/money-mistakes-airport-goog_l_6b218493e4b0a3b641ea24b7"
     },
     {
-      "title": "China’s Political and Economic Nightmare",
+      "title": "I spent 28 hours in Emirates Premium Economy. The food tasted restaurant-quality, but I was surprised WiFi cost extra.",
       "tag": "金",
       "ago": "1日前",
-      "url": "https://dailyreckoning.com/post/chinas-political-and-economic-nightmare"
+      "url": "https://www.businessinsider.com/flew-emirates-premium-economy-cabin-review-long-haul-2026-11"
     },
     {
-      "title": "Unreliable power costing Nigeria billions – Emmanuel",
+      "title": "Trump calls Fed the 'biggest' US enemy over China or Russia",
       "tag": "経済",
       "ago": "1日前",
-      "url": "https://punchng.com/unreliable-power-costing-nigeria-billions-emmanuel/"
+      "url": "https://www.channelnewsasia.com/world/trump-calls-fed-biggest-us-enemy-over-china-or-russia-6738676"
     },
     {
-      "title": "American Healthcare REIT (AHR): What’s Behind Morgan Stanley’s Higher Target?",
+      "title": "Euro set for worst year since 2015, yen on intervention watch",
       "tag": "経済",
       "ago": "1日前",
-      "url": "https://biztoc.com/x/0e158467d50ebfb7"
+      "url": "https://www.freemalaysiatoday.com/category/business/2026/12/28/euro-set-for-worst-year-since-2015-yen-on-intervention-watch"
     }
   ],
   "summary": "毎朝自動更新中。価格データはyfinance・CoinGeckoより取得。",
   "history": {
     "sp500": {
       "dates": [
-        "11/12",
         "11/13",
         "11/16",
         "11/17",
@@ -102,10 +101,10 @@
         "12/21",
         "12/22",
         "12/23",
-        "12/24"
+        "12/24",
+        "12/28"
       ],
       "values": [
-        7592.4,
         7561.67,
         7416.59,
         7340.53,
@@ -134,7 +133,8 @@
         7349.16,
         7318.07,
         7378.44,
-        7430.93
+        7430.93,
+        7418.97
       ]
     },
     "gold": {
@@ -167,7 +167,7 @@
         "12/22",
         "12/23",
         "12/24",
-        "12/27"
+        "12/28"
       ],
       "values": [
         3853.0,
@@ -198,12 +198,11 @@
         3607.3,
         3618.6,
         3646.7,
-        3632.7
+        3620.9
       ]
     },
     "usdjpy": {
       "dates": [
-        "11/16",
         "11/17",
         "11/18",
         "11/19",
@@ -232,10 +231,10 @@
         "12/22",
         "12/23",
         "12/24",
-        "12/28"
+        "12/28",
+        "12/29"
       ],
       "values": [
-        159.78,
         159.52,
         159.5,
         159.38,
@@ -264,12 +263,12 @@
         161.69,
         161.61,
         161.81,
-        161.9
+        161.91,
+        162.72
       ]
     },
     "nasdaq": {
       "dates": [
-        "11/12",
         "11/13",
         "11/16",
         "11/17",
@@ -298,10 +297,10 @@
         "12/21",
         "12/22",
         "12/23",
-        "12/24"
+        "12/24",
+        "12/28"
       ],
       "values": [
-        25366.09,
         25136.27,
         24509.76,
         24328.38,
@@ -330,7 +329,8 @@
         25017.28,
         24745.98,
         25028.96,
-        25187.15
+        25187.15,
+        25090.63
       ]
     }
   }
