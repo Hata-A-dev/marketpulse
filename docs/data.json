@@ -1,79 +1,86 @@
 {
-  "updated_at": "2026-12-29 03:18 UTC",
+  "updated_at": "2026-12-30 01:43 UTC",
   "prices": {
     "sp500": {
-      "price": 7418.97,
-      "change_pct": -0.16
+      "price": 7393.4,
+      "change_pct": -0.34
     },
     "nasdaq": {
-      "price": 25090.63,
-      "change_pct": -0.38
+      "price": 24936.33,
+      "change_pct": -0.61
+    },
+    "gold": {
+      "price": 3557.8,
+      "change_pct": -1.26
     },
     "usdjpy": {
-      "price": 162.72,
-      "change_pct": 0.5
+      "price": 162.71,
+      "change_pct": 0.08
+    },
+    "vix": {
+      "price": 15.55,
+      "change_pct": 0.78
     },
     "usbond": {
-      "price": 5.04,
-      "change_pct": 0.2
+      "price": 5.06,
+      "change_pct": 0.4
     },
     "btc": {}
   },
   "news": [
     {
-      "title": "Stocks to watch: Infosys, Dr Reddy's, Olectra Green, IREDA, Tata Power",
+      "title": "D-Street poised for positive start as GIFT Nifty signals gains",
       "tag": "株式",
       "ago": "1日前",
-      "url": "https://www.business-standard.com/markets/news/stocks-to-watch-december-28-infosys-dr-reddy-s-olectra-green-ireda-tata-power-126122800085_1.html"
+      "url": "https://m.economictimes.com/markets/stocks/news/d-street-poised-for-positive-start-as-gift-nifty-signals-gains/articleshow/137125148.cms"
     },
     {
-      "title": "Stock Market LIVE: GIFT Nifty rises 100pts; Asia mkts fall as US puts curbs on chip exports to China",
+      "title": "Is Trade Desk's Cash Worth Buying While Sales Stall?",
       "tag": "株式",
       "ago": "1日前",
-      "url": "https://www.business-standard.com/markets/news/stock-market-live-december-28-nse-bse-sensex-today-nifty50-gift-nifty-anjali-labtech-share-price-ipo-today-126122800070_1.html"
+      "url": "https://biztoc.com/x/dd1c9c649b138654"
     },
     {
-      "title": "Coinbase’s Christmas exploit, Bitcoin’s Santa rally: Hodler’s Digest",
+      "title": "Crypto Market Today, Dec. 28: Bitcoin and Ethereum Slide as U.S. Strikes on Cuba Heighten Geopolitical Tensions Further",
       "tag": "BTC",
       "ago": "1日前",
-      "url": "https://cointelegraph.com/magazine/coinbases-christmas-exploit-bitcoins-santa-rally-hodlers-digest"
+      "url": "https://biztoc.com/x/df5e02d4b3886ca1"
     },
     {
-      "title": "What Would Happen to Bitcoin if the U.S. Entered a Recession?",
+      "title": "The Matrix Is Crumbling, and the Best Way to Fight It Is to Stop Playing by Its Rules",
       "tag": "BTC",
       "ago": "1日前",
-      "url": "https://biztoc.com/x/c23ae5355796e5c1"
+      "url": "https://activistpost.com/the-matrix-is-crumbling-and-the-best-way-to-fight-it-is-to-stop-playing-by-its-rules/"
     },
     {
-      "title": "10 Mistakes At The Airport That Are Costing You Money",
+      "title": "Mayor Mamdani’s looming tax hikes: Letters to the Editor — Dec. 29, 2026",
       "tag": "金",
       "ago": "1日前",
-      "url": "https://www.huffpost.com/entry/money-mistakes-airport-goog_l_6b218493e4b0a3b641ea24b7"
+      "url": "https://nypost.com/2026/12/28/opinion/mayor-mamdanis-looming-tax-hikes-letters/"
     },
     {
-      "title": "I spent 28 hours in Emirates Premium Economy. The food tasted restaurant-quality, but I was surprised WiFi cost extra.",
+      "title": "China’s Monopoly vs. Trump’s Cards",
       "tag": "金",
       "ago": "1日前",
-      "url": "https://www.businessinsider.com/flew-emirates-premium-economy-cabin-review-long-haul-2026-11"
+      "url": "https://dailyreckoning.com/post/chinas-monopoly-vs-trumps-cards"
     },
     {
-      "title": "Trump calls Fed the 'biggest' US enemy over China or Russia",
+      "title": "Trump says Federal Reserve is the 'biggest and most dangerous enemy' of the US",
       "tag": "経済",
       "ago": "1日前",
-      "url": "https://www.channelnewsasia.com/world/trump-calls-fed-biggest-us-enemy-over-china-or-russia-6738676"
+      "url": "https://abcnews.com/Business/trump-federal-reserve-biggest-dangerous-enemy-us/story?id=139219725"
     },
     {
-      "title": "Euro set for worst year since 2015, yen on intervention watch",
+      "title": "Bitcoin stalls below US$50,000 as geopolitical tensions escalate",
       "tag": "経済",
       "ago": "1日前",
-      "url": "https://www.freemalaysiatoday.com/category/business/2026/12/28/euro-set-for-worst-year-since-2015-yen-on-intervention-watch"
+      "url": "https://www.freemalaysiatoday.com/category/business/2026/12/29/bitcoin-stalls-below-us-50-000-as-geopolitical-tensions-escalate"
     }
   ],
   "summary": "毎朝自動更新中。価格データはyfinance・CoinGeckoより取得。",
   "history": {
     "sp500": {
       "dates": [
-        "11/13",
         "11/16",
         "11/17",
         "11/18",
@@ -102,10 +109,10 @@
         "12/22",
         "12/23",
         "12/24",
-        "12/28"
+        "12/28",
+        "12/29"
       ],
       "values": [
-        7561.67,
         7416.59,
         7340.53,
         7323.63,
@@ -134,12 +141,12 @@
         7318.07,
         7378.44,
         7430.93,
-        7418.97
+        7418.97,
+        7393.4
       ]
     },
     "gold": {
       "dates": [
-        "11/16",
         "11/17",
         "11/18",
         "11/19",
@@ -167,10 +174,10 @@
         "12/22",
         "12/23",
         "12/24",
-        "12/28"
+        "12/28",
+        "12/29"
       ],
       "values": [
-        3853.0,
         3864.2,
         3741.9,
         3685.5,
@@ -198,12 +205,12 @@
         3607.3,
         3618.6,
         3646.7,
-        3620.9
+        3603.1,
+        3558.1
       ]
     },
     "usdjpy": {
       "dates": [
-        "11/17",
         "11/18",
         "11/19",
         "11/20",
@@ -232,10 +239,10 @@
         "12/23",
         "12/24",
         "12/28",
-        "12/29"
+        "12/29",
+        "12/30"
       ],
       "values": [
-        159.52,
         159.5,
         159.38,
         159.71,
@@ -264,12 +271,12 @@
         161.61,
         161.81,
         161.91,
+        162.58,
         162.72
       ]
     },
     "nasdaq": {
       "dates": [
-        "11/13",
         "11/16",
         "11/17",
         "11/18",
@@ -298,10 +305,10 @@
         "12/22",
         "12/23",
         "12/24",
-        "12/28"
+        "12/28",
+        "12/29"
       ],
       "values": [
-        25136.27,
         24509.76,
         24328.38,
         24429.88,
@@ -330,7 +337,8 @@
         24745.98,
         25028.96,
         25187.15,
-        25090.63
+        25090.63,
+        24936.33
       ]
     }
   }
