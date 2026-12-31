@@ -1,87 +1,76 @@
 {
-  "updated_at": "2026-12-30 01:43 UTC",
+  "updated_at": "2026-12-31 01:23 UTC",
   "prices": {
     "sp500": {
-      "price": 7393.4,
-      "change_pct": -0.34
+      "price": 7331.44,
+      "change_pct": -0.84
     },
     "nasdaq": {
-      "price": 24936.33,
-      "change_pct": -0.61
-    },
-    "gold": {
-      "price": 3557.8,
-      "change_pct": -1.26
+      "price": 24729.82,
+      "change_pct": -0.83
     },
     "usdjpy": {
-      "price": 162.71,
-      "change_pct": 0.08
+      "price": 162.22,
+      "change_pct": -0.32
     },
     "vix": {
-      "price": 15.55,
-      "change_pct": 0.78
+      "price": 16.82,
+      "change_pct": 8.17
     },
     "usbond": {
       "price": 5.06,
-      "change_pct": 0.4
+      "change_pct": 0.0
     },
     "btc": {}
   },
   "news": [
     {
-      "title": "D-Street poised for positive start as GIFT Nifty signals gains",
+      "title": "The Stock Market Is Sounding an Alarm for the First Time in Nearly 30 Years. Here's Where the S&P 500 Is Headed in 2027, According to History",
       "tag": "株式",
       "ago": "1日前",
-      "url": "https://m.economictimes.com/markets/stocks/news/d-street-poised-for-positive-start-as-gift-nifty-signals-gains/articleshow/137125148.cms"
+      "url": "https://biztoc.com/x/cf4f8ad40a7ef067"
     },
     {
-      "title": "Is Trade Desk's Cash Worth Buying While Sales Stall?",
+      "title": "Global Market Today: Asian equities decline, Treasuries hold losses",
       "tag": "株式",
       "ago": "1日前",
-      "url": "https://biztoc.com/x/dd1c9c649b138654"
+      "url": "https://m.economictimes.com/markets/us-stocks/news/global-market-today-asian-equities-decline-treasuries-hold-losses/articleshow/137155261.cms"
     },
     {
-      "title": "Crypto Market Today, Dec. 28: Bitcoin and Ethereum Slide as U.S. Strikes on Cuba Heighten Geopolitical Tensions Further",
+      "title": "ETH whale who bought $73M at $2,132 starts selling to cut losses",
       "tag": "BTC",
       "ago": "1日前",
-      "url": "https://biztoc.com/x/df5e02d4b3886ca1"
+      "url": "https://zycrypto.com/ethereum-whale-moves-eth-falconx-cut-losses/"
     },
     {
-      "title": "The Matrix Is Crumbling, and the Best Way to Fight It Is to Stop Playing by Its Rules",
+      "title": "One of the World's Top Bitcoin Mining Nations Is Now Mining for the State",
       "tag": "BTC",
       "ago": "1日前",
-      "url": "https://activistpost.com/the-matrix-is-crumbling-and-the-best-way-to-fight-it-is-to-stop-playing-by-its-rules/"
+      "url": "https://decrypt.co/385760/kazakhstan-bitcoin-mining-state-crypto-reserve"
     },
     {
-      "title": "Mayor Mamdani’s looming tax hikes: Letters to the Editor — Dec. 29, 2026",
+      "title": "Learn from my mistakes",
       "tag": "金",
       "ago": "1日前",
-      "url": "https://nypost.com/2026/12/28/opinion/mayor-mamdanis-looming-tax-hikes-letters/"
+      "url": "https://dailyreckoning.com/post/learn-from-my-mistakes"
     },
     {
-      "title": "China’s Monopoly vs. Trump’s Cards",
+      "title": "Today’s News in a Nutshell",
       "tag": "金",
       "ago": "1日前",
-      "url": "https://dailyreckoning.com/post/chinas-monopoly-vs-trumps-cards"
+      "url": "https://english.khabarhub.com/2026/29/581431/"
     },
     {
-      "title": "Trump says Federal Reserve is the 'biggest and most dangerous enemy' of the US",
+      "title": "Trump Declares Federal Reserve America’s ‘Biggest and Most Dangerous Enemy’",
       "tag": "経済",
       "ago": "1日前",
-      "url": "https://abcnews.com/Business/trump-federal-reserve-biggest-dangerous-enemy-us/story?id=139219725"
-    },
-    {
-      "title": "Bitcoin stalls below US$50,000 as geopolitical tensions escalate",
-      "tag": "経済",
-      "ago": "1日前",
-      "url": "https://www.freemalaysiatoday.com/category/business/2026/12/29/bitcoin-stalls-below-us-50-000-as-geopolitical-tensions-escalate"
+      "url": "https://www.thegatewaypundit.com/2026/12/trump-declares-federal-reserve-americas-biggest-most-dangerous/"
     }
   ],
   "summary": "毎朝自動更新中。価格データはyfinance・CoinGeckoより取得。",
   "history": {
     "sp500": {
       "dates": [
-        "11/16",
         "11/17",
         "11/18",
         "11/19",
@@ -110,10 +99,10 @@
         "12/23",
         "12/24",
         "12/28",
-        "12/29"
+        "12/29",
+        "12/30"
       ],
       "values": [
-        7416.59,
         7340.53,
         7323.63,
         7175.83,
@@ -142,12 +131,12 @@
         7378.44,
         7430.93,
         7418.97,
-        7393.4
+        7393.4,
+        7331.44
       ]
     },
     "gold": {
       "dates": [
-        "11/17",
         "11/18",
         "11/19",
         "11/20",
@@ -175,10 +164,10 @@
         "12/23",
         "12/24",
         "12/28",
-        "12/29"
+        "12/29",
+        "12/30"
       ],
       "values": [
-        3864.2,
         3741.9,
         3685.5,
         3515.4,
@@ -206,12 +195,12 @@
         3618.6,
         3646.7,
         3603.1,
-        3558.1
+        3564.2,
+        3521.6
       ]
     },
     "usdjpy": {
       "dates": [
-        "11/18",
         "11/19",
         "11/20",
         "11/23",
@@ -240,10 +229,10 @@
         "12/24",
         "12/28",
         "12/29",
-        "12/30"
+        "12/30",
+        "12/31"
       ],
       "values": [
-        159.5,
         159.38,
         159.71,
         158.93,
@@ -272,12 +261,12 @@
         161.81,
         161.91,
         162.58,
-        162.72
+        162.74,
+        162.22
       ]
     },
     "nasdaq": {
       "dates": [
-        "11/16",
         "11/17",
         "11/18",
         "11/19",
@@ -306,10 +295,10 @@
         "12/23",
         "12/24",
         "12/28",
-        "12/29"
+        "12/29",
+        "12/30"
       ],
       "values": [
-        24509.76,
         24328.38,
         24429.88,
         23879.2,
@@ -338,7 +327,8 @@
         25028.96,
         25187.15,
         25090.63,
-        24936.33
+        24936.33,
+        24729.82
       ]
     }
   }
