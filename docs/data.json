@@ -1,77 +1,78 @@
 {
-  "updated_at": "2026-12-31 01:23 UTC",
+  "updated_at": "2027-01-01 01:43 UTC",
   "prices": {
     "sp500": {
-      "price": 7331.44,
-      "change_pct": -0.84
+      "price": 7265.61,
+      "change_pct": -0.9
     },
     "nasdaq": {
-      "price": 24729.82,
-      "change_pct": -0.83
-    },
-    "usdjpy": {
-      "price": 162.22,
-      "change_pct": -0.32
+      "price": 24493.17,
+      "change_pct": -0.96
     },
     "vix": {
-      "price": 16.82,
-      "change_pct": 8.17
+      "price": 17.69,
+      "change_pct": 5.17
     },
     "usbond": {
-      "price": 5.06,
-      "change_pct": 0.0
+      "price": 5.2,
+      "change_pct": 2.77
     },
     "btc": {}
   },
   "news": [
     {
-      "title": "The Stock Market Is Sounding an Alarm for the First Time in Nearly 30 Years. Here's Where the S&P 500 Is Headed in 2027, According to History",
+      "title": "Australian shares set for smallest annual gain since 2014 as inflation, rate hikes bite",
       "tag": "株式",
       "ago": "1日前",
-      "url": "https://biztoc.com/x/cf4f8ad40a7ef067"
+      "url": "https://www.channelnewsasia.com/business/australian-shares-set-smallest-annual-gain-2014-inflation-rate-hikes-bite-6743941"
     },
     {
-      "title": "Global Market Today: Asian equities decline, Treasuries hold losses",
+      "title": "Sees a More Significant Dip Than Broader Market: Some Facts to Know",
       "tag": "株式",
       "ago": "1日前",
-      "url": "https://m.economictimes.com/markets/us-stocks/news/global-market-today-asian-equities-decline-treasuries-hold-losses/articleshow/137155261.cms"
+      "url": "https://biztoc.com/x/096a08e4e57e1f9d"
     },
     {
-      "title": "ETH whale who bought $73M at $2,132 starts selling to cut losses",
+      "title": "Bitcoin Soars Above $51,000 As Rival Developers Agree On A Quantum Fix",
       "tag": "BTC",
       "ago": "1日前",
-      "url": "https://zycrypto.com/ethereum-whale-moves-eth-falconx-cut-losses/"
+      "url": "https://www.zerohedge.com/crypto/bitcoin-soars-above-51000-rival-developers-agree-quantum-fix"
     },
     {
-      "title": "One of the World's Top Bitcoin Mining Nations Is Now Mining for the State",
+      "title": "Putin Criminalizes Off-The-Books Crypto Mining As Tens Of Thousands Dodge The Tax Man",
       "tag": "BTC",
       "ago": "1日前",
-      "url": "https://decrypt.co/385760/kazakhstan-bitcoin-mining-state-crypto-reserve"
+      "url": "https://www.zerohedge.com/crypto/putin-criminalizes-books-crypto-mining-tens-thousands-dodge-tax-man"
     },
     {
-      "title": "Learn from my mistakes",
+      "title": "Hawkish FOMC Minutes Show \"Almost All\" Fed Officials See More Hikes, \"A Couple\" Saw Merit In 50bps In December",
       "tag": "金",
       "ago": "1日前",
-      "url": "https://dailyreckoning.com/post/learn-from-my-mistakes"
+      "url": "https://www.zerohedge.com/markets/hawkish-fomc-minutes-show-almost-all-fed-officials-see-more-hikes-couple-saw-merit-50bps"
     },
     {
-      "title": "Today’s News in a Nutshell",
+      "title": "REVIEW 2026: Kevin’s Year in Passenger Experience",
       "tag": "金",
       "ago": "1日前",
-      "url": "https://english.khabarhub.com/2026/29/581431/"
+      "url": "https://economyclassandbeyond.boardingarea.com/2026/12/30/review-2026-kevins-year-in-passenger-experience/"
     },
     {
-      "title": "Trump Declares Federal Reserve America’s ‘Biggest and Most Dangerous Enemy’",
+      "title": "Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern",
       "tag": "経済",
       "ago": "1日前",
-      "url": "https://www.thegatewaypundit.com/2026/12/trump-declares-federal-reserve-americas-biggest-most-dangerous/"
+      "url": "https://m.economictimes.com/news/international/world-news/fed-december-meeting-minutes-show-strong-lean-to-more-rate-hikes-heightened-inflation-concern/articleshow/137185329.cms"
+    },
+    {
+      "title": "Global Market Today: Asian stocks dip in thin trading, dollar steadies",
+      "tag": "経済",
+      "ago": "1日前",
+      "url": "https://m.economictimes.com/markets/us-stocks/news/global-market-today-asian-stocks-dip-in-thin-trading-dollar-steadies/articleshow/137185244.cms"
     }
   ],
   "summary": "毎朝自動更新中。価格データはyfinance・CoinGeckoより取得。",
   "history": {
     "sp500": {
       "dates": [
-        "11/17",
         "11/18",
         "11/19",
         "11/20",
@@ -100,10 +101,10 @@
         "12/24",
         "12/28",
         "12/29",
-        "12/30"
+        "12/30",
+        "12/31"
       ],
       "values": [
-        7340.53,
         7323.63,
         7175.83,
         6910.39,
@@ -132,12 +133,12 @@
         7430.93,
         7418.97,
         7393.4,
-        7331.44
+        7331.44,
+        7265.61
       ]
     },
     "gold": {
       "dates": [
-        "11/18",
         "11/19",
         "11/20",
         "11/23",
@@ -165,10 +166,10 @@
         "12/24",
         "12/28",
         "12/29",
-        "12/30"
+        "12/30",
+        "12/31"
       ],
       "values": [
-        3741.9,
         3685.5,
         3515.4,
         3651.4,
@@ -196,7 +197,8 @@
         3646.7,
         3603.1,
         3564.2,
-        3521.6
+        3533.6,
+        3588.9
       ]
     },
     "usdjpy": {
@@ -262,12 +264,11 @@
         161.91,
         162.58,
         162.74,
-        162.22
+        162.43
       ]
     },
     "nasdaq": {
       "dates": [
-        "11/17",
         "11/18",
         "11/19",
         "11/20",
@@ -296,10 +297,10 @@
         "12/24",
         "12/28",
         "12/29",
-        "12/30"
+        "12/30",
+        "12/31"
       ],
       "values": [
-        24328.38,
         24429.88,
         23879.2,
         22617.73,
@@ -328,7 +329,8 @@
         25187.15,
         25090.63,
         24936.33,
-        24729.82
+        24729.82,
+        24493.17
       ]
     }
   }
