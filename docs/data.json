@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01 01:43 UTC",
+  "updated_at": "2027-01-02 01:44 UTC",
   "prices": {
     "sp500": {
       "price": 7265.61,
@@ -9,10 +9,6 @@
       "price": 24493.17,
       "change_pct": -0.96
     },
-    "vix": {
-      "price": 17.69,
-      "change_pct": 5.17
-    },
     "usbond": {
       "price": 5.2,
       "change_pct": 2.77
@@ -21,52 +17,52 @@
   },
   "news": [
     {
-      "title": "Australian shares set for smallest annual gain since 2014 as inflation, rate hikes bite",
+      "title": "Gains As Market Dips: What You Should Know",
       "tag": "株式",
       "ago": "1日前",
-      "url": "https://www.channelnewsasia.com/business/australian-shares-set-smallest-annual-gain-2014-inflation-rate-hikes-bite-6743941"
+      "url": "https://biztoc.com/x/368d0849a5ee424c"
     },
     {
-      "title": "Sees a More Significant Dip Than Broader Market: Some Facts to Know",
+      "title": "Ascends While Market Falls: Some Facts to Note",
       "tag": "株式",
       "ago": "1日前",
-      "url": "https://biztoc.com/x/096a08e4e57e1f9d"
+      "url": "https://biztoc.com/x/0ab00a0882cafad2"
     },
     {
-      "title": "Bitcoin Soars Above $51,000 As Rival Developers Agree On A Quantum Fix",
+      "title": "US Starts Paying Victims From $475 Million Iran Cryptocurrency Recovery",
       "tag": "BTC",
       "ago": "1日前",
-      "url": "https://www.zerohedge.com/crypto/bitcoin-soars-above-51000-rival-developers-agree-quantum-fix"
+      "url": "https://www.dcforecasts.com/regulation/iran-cryptocurrency-475-million-victim-compensation/"
     },
     {
-      "title": "Putin Criminalizes Off-The-Books Crypto Mining As Tens Of Thousands Dodge The Tax Man",
+      "title": "Stocks slide to end a bumpy 2026 — as S&P 500 marks worst return in three years",
       "tag": "BTC",
       "ago": "1日前",
-      "url": "https://www.zerohedge.com/crypto/putin-criminalizes-books-crypto-mining-tens-thousands-dodge-tax-man"
+      "url": "https://nypost.com/2026/12/31/business/stocks-slide-to-end-a-bumpy-2026-as-sp-500-marks-worst-return-in-three-years/"
     },
     {
-      "title": "Hawkish FOMC Minutes Show \"Almost All\" Fed Officials See More Hikes, \"A Couple\" Saw Merit In 50bps In December",
+      "title": "Happy New Year! Read our world-class racing EXPERTS with their early-bird bookie-bashing tips for ALL the big races in 2027... including a 100-1 outsider for Grand National GLORY!",
       "tag": "金",
       "ago": "1日前",
-      "url": "https://www.zerohedge.com/markets/hawkish-fomc-minutes-show-almost-all-fed-officials-see-more-hikes-couple-saw-merit-50bps"
+      "url": "https://www.dailymail.com/sport/racing/article-16404957/2027-racing-tips.html"
     },
     {
-      "title": "REVIEW 2026: Kevin’s Year in Passenger Experience",
+      "title": "JAN MOIR: The Gucci chief's gaffe has unzipped a truth about the moral putridity lurking behind our luxury brands",
       "tag": "金",
       "ago": "1日前",
-      "url": "https://economyclassandbeyond.boardingarea.com/2026/12/30/review-2026-kevins-year-in-passenger-experience/"
+      "url": "https://www.dailymail.com/opinion/uk/article-16404651/JAN-MOIR-Gucci-gaffe-luxury-brands-Luca-Meo.html"
     },
     {
-      "title": "Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern",
+      "title": "Gold or silver? Why staggered buying makes sense in 2027",
       "tag": "経済",
       "ago": "1日前",
-      "url": "https://m.economictimes.com/news/international/world-news/fed-december-meeting-minutes-show-strong-lean-to-more-rate-hikes-heightened-inflation-concern/articleshow/137185329.cms"
+      "url": "https://m.economictimes.com/markets/commodities/news/gold-or-silver-why-staggered-buying-makes-sense-in-2027/articleshow/137213292.cms"
     },
     {
-      "title": "Global Market Today: Asian stocks dip in thin trading, dollar steadies",
+      "title": "Why There Is Still No Peace On Earth",
       "tag": "経済",
       "ago": "1日前",
-      "url": "https://m.economictimes.com/markets/us-stocks/news/global-market-today-asian-stocks-dip-in-thin-trading-dollar-steadies/articleshow/137185244.cms"
+      "url": "https://original.antiwar.com/david_stockman/2026/12/31/why-there-is-still-no-peace-on-earth/"
     }
   ],
   "summary": "毎朝自動更新中。価格データはyfinance・CoinGeckoより取得。",
@@ -198,7 +194,7 @@
         3603.1,
         3564.2,
         3533.6,
-        3588.9
+        3596.7
       ]
     },
     "usdjpy": {
